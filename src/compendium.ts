@@ -310,7 +310,7 @@ export const COMPENDIUM = {
     "super": [
      "Sentinel Shield",
      "Twilight Arsenal",
-     "Ward of Dawn"
+     "Ward of Dawn Bubble"
     ],
     "melee": [
      "Shield Bash",
@@ -496,7 +496,7 @@ export const COMPENDIUM = {
  },
  "desc": {
   "Solar|fragment|Ember of Ashes": "Scorch Stacks inflicted are increased by 50%, rounded up. Eg: x3 -> x5 | x40 -> x60. Every source of Scorch will have its base number alongside Ember of Ashes' benefit in smaller text next to the regular stack amount.…",
-  "Solar|fragment|Ember of Beams": "Solar Super Ability projectiles have stronger tracking towards enemies. Currently only works with Blade Barrage Knives, Daybreak Projectiles. and Song of Flame Projectiles?",
+  "Solar|fragment|Ember of Beams": "Solar Super Ability projectiles have stronger tracking towards enemies. Only works with Hammer of Sol, Blade Barrage, Daybreak. and Song of Flame.",
   "Solar|fragment|Ember of Benevolence": "Upon bestowing cure, radiant, restoration, or reviving an ally: 300% Additional Base Grenade, Melee, and Class Ability Regeneration Rate for 7 [4] seconds.",
   "Solar|fragment|Ember of Blistering": "Ignition Kills grant Grenade Ability Energy based on Enemy Rank. T1 Combatant = 8% | T2 = 12.25% | T3 = 16.5% | T4 = 25% | Guardians = 20.75%",
   "Solar|fragment|Ember of Char": "Ignitions inflict x40+20 Scorch to enemies damaged by the explosion. Does not apply to the ignited enemy.",
@@ -506,7 +506,7 @@ export const COMPENDIUM = {
   "Solar|fragment|Ember of Mercy": "On Firesprite Pickup: Restoration x1 for 2+1 seconds. If Restoration is active, then it will extend its duration by 2+1 seconds. Picking up a Firesprite while a Solar Effect's timer is >15 seconds will lower it to 15…",
   "Solar|fragment|Ember of Resolve": "Grenade Kills grant Cure x1.",
   "Solar|fragment|Ember of Searing": "Killing Scorched enemies grants Melee Ability Energy based on Enemy Rank and spawns a Firesprite. T1 Combatant = 8% | T2 = 15% | T3 = 17.5% | T4 = 25% | Guardians = 20%",
-  "Solar|fragment|Ember of Singeing": "400% Additional Base Class Ability Regeneration Rate for 3 seconds upon inflicting Scorch to enemies. Only triggers upon inflicting Scorch to a non-scorched enemy. Will not activate if the enemy dies from the hit that…",
+  "Solar|fragment|Ember of Singeing": "400% Additional Base Class Ability Regeneration Rate for 3 seconds upon inflicting Scorch to enemies. Incurs a 4.5 second cooldown between triggers. Only triggers upon inflicting Scorch to a non-scorched enemy. Will…",
   "Solar|fragment|Ember of Solace": "Restoration and Radiant effects last 50% longer on the user. Sources of Solar Effects will have their base duration alongside Ember of Solace's benefit in smaller text. Eg: 10+5 Radiant, or 4+2 Restoration.",
   "Solar|fragment|Ember of Tempering": "Solar Weapon Kills grant a stack of Ember of Tempering for the user and allies within 15 meters for 8 seconds, up to a maximum of 3 stacks.",
   "Solar|fragment|Ember of Torches": "Powered Melee Hits grant Radiant for 8+4 seconds to the user and allies within 8 meters.",
@@ -532,12 +532,12 @@ export const COMPENDIUM = {
   "Solar|aspect|On Your Mark": "Upon scoring Precision Kills, Precision Hits, or using Class Abilities: Grants the user and allies within 15 meters stacks of On Your Mark for 12 seconds, up to a maximum of 10 stacks. Precision Kills and Hand Cannon…",
   "Solar|melee|Hammer Strike": "Shared with other Shoulder Charge Abilities: Requires sprinting for 1.25 seconds. Drains 15% Melee Ability Energy if no enemy is hit. Unable to use during slide if user shoots. Guardians directly hit by Shoulder Charge…",
   "Solar|melee|Throwing Hammer": "Quickly throws a Solar Hammer that deals 539 [90] damage. Deals increased damage based on the distance traveled, up to 36% increased damage at 35+ meters. Multiplicative to everything. <2m = Base | 2-4m = 6% | 5-8m =…",
-  "Solar|super|Burning Maul": "Light Attack | Drains 4% Super Energy. Spinning attack that deals 111 [?] damage 4 times. Has a 0.67 second delay between light attacks. Continously scoring hits grants 40% Increased Attack Speed until no longer…",
+  "Solar|super|Burning Maul": "Passively grants +40 Health Stat while Super Ability is active.",
   "Solar|super|Hammer of Sol": "Light Attack | Drains 12% Super Energy Throws a Hammer that explodes on impact, dealing up to 445 [?] damage. Has a 1.5 seconds delay between Hammer Throws. Impacts release 4 shrapnel, dealing up to 396 [?] damage each.",
   "Solar|aspect|Consecration": "While sliding: [Melee Ability] launches a wave of Solar Energy 20 meters forward, dealing 40 [30] damage and inflicting x40+20 Scorch. Only consumes 50% Melee Ability Energy if the slam is not activated. Unable to use…",
   "Solar|aspect|Roaring Flames": "Solar Ability Kills and Ignition Kills grant a stack of Roaring Flames for 20 seconds, up to a maximum of 3 stacks. Additional Solar Ability and Ignition Kills refresh the buff duration.",
   "Solar|aspect|Shieldburst": "On Barricade Placement | Overrides the Class Ability to Remote Detonator. Remote Detonator causes the barricade to detonate, triggering an explosion that heavily knocks back and deals damage. Explosion counts as…",
-  "Solar|aspect|Sol Invictus": "Solar Ability Kills, Scorched Enemy Kills, and Hammer of Sol Impacts create a Sunspot for ? seconds. Standing in a Sunspot refreshes its duration, up to a maximum duration of 12 seconds.",
+  "Solar|aspect|Sol Invictus": "Solar Ability Kills, Scorched Enemy Kills, and Hammer of Sol Impacts create a Sunspot for 12 seconds. Standing in a Sunspot refreshes its duration, up to a maximum duration of 12 seconds.",
   "Solar|melee|Celestial Fire": "Sends out a spiral of 3 homing Solar blasts.",
   "Solar|melee|Incinerator Snap": "Creates a fan of 5 burning sparks.",
   "Solar|super|Song of Flame": "Song of Flame: Caster is granted +100 Grenade, +100 Melee, +100 Class, Radiant and Scorching Rounds. Weapon Kills by the Caster count as Super Kills. Weapon damage does not count as Ability damage. Allies within 15…",
@@ -548,19 +548,19 @@ export const COMPENDIUM = {
   "Solar|aspect|Icarus Dash": "Horizontal dash that travels 8 meters. Distance is increased by 25% while in Daybreak. Incurs a 4 second cooldown after usage.",
   "Solar|aspect|Touch of Flame": "Enhances certain Grenade types:",
   "Arc|fragment|Spark of Amplitude": "While Amplified: Scoring 2 kills within 4 seconds of each creates an Orb of Power that grants 2.5% Super Energy. Triggering Amplified through an Arc Kill will count the kill towards the 2-kill counter. Incurs a 10…",
-  "Arc|fragment|Spark of Beacons": "Special and Heavy Ammo Arc Weapon Kills while Amplified create a blinding blast, inflicting Blind to enemies within 7.5 metres.",
-  "Arc|fragment|Spark of Brilliance": "Precision Kills against Blinded Enemies trigger a Blinding blast, inflicting Blind to enemies within 7.5 metres.",
+  "Arc|fragment|Spark of Beacons": "Special and Heavy Ammo Arc Weapon Kills while Amplified create a blinding blast, inflicting Blind to enemies within 6 metres.",
+  "Arc|fragment|Spark of Brilliance": "Precision Kills against Blinded Enemies trigger a Blinding blast, inflicting Blind to enemies within 6 metres.",
   "Arc|fragment|Spark of Discharge": "Arc Weapon Kills progress a counter that spawns an Ionic Trace upon reaching 100%. Rank-And-File = 34% | Elite = 67% | Miniboss+ = 100% | Guardians = 67%",
   "Arc|fragment|Spark of Feedback": "Upon being physically struck by a Melee Attack: 100% [50% | 15% while Knockout is active] Increased Melee Damage for the next Melee Hit within 5 seconds. Buff is not refreshable.",
   "Arc|fragment|Spark of Focus": "After 1.25 seconds of sprinting, while maintaining both sprint and a movement speed of at least 5m/s: 150% [75%] Additional Base Class Ability Regeneration Rate. Deactivates once Class Ability has at least 1 charge…",
   "Arc|fragment|Spark of Frequency": "Upon scoring a Melee Hit: +15 Stability, +50 Reload Speed, and 0.8x Reload Duration Multiplier for 5.25 seconds.",
-  "Arc|fragment|Spark of Haste": "After 1.25 seconds of sprinting, while maintaining both sprint and a movement speed of at least 5m/s: Grants +50 Health Stat.",
-  "Arc|fragment|Spark of Instinct": "While at Critical Health: Being damaged releases a burst of Arc Energy, dealing up to 46 [20] damage and inflicting Jolt to enemies within ? metres. Incurs a 15? second cooldown between activations.",
+  "Arc|fragment|Spark of Haste": "After 1 seconds of sprinting, while maintaining both sprint and a movement speed of at least 6.5m/s: Grants +50 Health Stat.",
+  "Arc|fragment|Spark of Instinct": "While at Critical Health: Being damaged releases a burst of Arc Energy, dealing up to 46 [20] damage and inflicting Jolt to enemies within 8 metres. Incurs a 15 second cooldown between activations.",
   "Arc|fragment|Spark of Ions": "Killing Jolted Enemies, or scoring a Bolt Charge Kill creates an Ionic Trace. Incurs a 10 second cooldown between Ionic Traces spawns.",
   "Arc|fragment|Spark of Magnitude": "Lightning Grenade fire an additional lightning bolt, increasing to a maximum of 5 bolts. Pulse Grenade release an additional 2 pulses, increasing to a maximum of 8 pulses. Storm Grenade release an additional barrage.…",
   "Arc|fragment|Spark of Momentum": "Upon sliding over Ammo Bricks while not on Full Ammo of the respective type: Refills the equipped weapon and grants x3 Bolt Charge.",
   "Arc|fragment|Spark of Recharge": "Upon reaching Critical Health: 400% [200%] Additional Base Grenade and Melee Ability Regeneration Rate. Buff lasts until Shields are fully restored.",
-  "Arc|fragment|Spark of Resistance": "While within 15 metres of at least 3 enemies: 25% [10%] Damage Resist. Lingers for 2 seconds.",
+  "Arc|fragment|Spark of Resistance": "While within 15 metres of at least 3 enemies: Up to 25% [10%] Damage Resist. Lingers for 2 seconds. Disabled in Super Ability.",
   "Arc|fragment|Spark of Shock": "Arc Grenades inflict Jolt on hit.",
   "Arc|fragment|Spark of Volts": "Finishers grant Amplified and x1 Bolt Charge.",
   "Arc|grenade|Arcbolt Grenade": "Scans and targets the closest enemy in Line of Sight within 12 meters upon impact, releasing Arc Lightning towards them after 1 second. After dealing damage, it chains to the closest enemy within 10 meters that hasn't…",
@@ -597,13 +597,13 @@ export const COMPENDIUM = {
   "Arc|aspect|Ionic Sentry": "Arc Kills and Kinetic Kills charge up an Ionic Sentry. Readies at 6 Charges. Weapon = 1 [2] | Abilities = 2 [?]",
   "Arc|aspect|Lightning Surge": "While Sliding: [Melee Ability] warps the user forward 10 meters, calling down 5 lightning bolts in a ⬠-shape 7 meters away from the exit point, and granting x1 Bolt Charge per enemy hit. Grants Amplified on usage. Does…",
   "Void|fragment|Echo of Cessation": "Finishers inflicting Volatile to enemies within ? metres. Killing Volatile Enemies spawns a Void Breach.",
-  "Void|fragment|Echo of Dilation": "Crouch Speed is set to 4 meters per second and grants doubled radar resolution while crouched. Crouch Speed cannot be decreased below 4m/s, identically to Transversives Steps.",
-  "Void|fragment|Echo of Domineering": "Suppressing an enemy grants +30 Weapons and 4% Forward Movement Speed Bonus for 10 seconds and refills the readied weapon. Incurs a 4 second cooldown before it can be reactivated.",
+  "Void|fragment|Echo of Dilation": "While crouched: Grants +100% Crouch Movement Speed and Enhanced Radar. (Has 12 sectors instead of 6)",
+  "Void|fragment|Echo of Domineering": "Suppressing an enemy grants +30 Weapons and +5% Standing Movement Speed for 10 seconds and refills the readied weapon. Incurs a 4 second cooldown before it can be reactivated.",
   "Void|fragment|Echo of Exchange": "Melee Kills grant Grenade Energy based on Enemy Rank. Tier 1 Combatants = 7.5% Tier 2 Combatants = 11% Tier 3 Combatants | Guardians = 16.25% Tier 4 Combatant | Minibosses | Bosses = 25%",
   "Void|fragment|Echo of Expulsion": "Void Ability Kills cause enemies to explode, dealing up to 160 [130] damage in a 7 metre radius.",
   "Void|fragment|Echo of Harvest": "Killing Weakened Enemies creates an Orb of Power that grants 2.5% Super Energy and a Void Breach. Incurs a 10 second cooldown upon creating an Orb of Power.",
   "Void|fragment|Echo of Instability": "Grenade Kills grant Volatile Rounds to Void Weapons for 11.25 [7.5] seconds. Does not require Void Grenade Kills.",
-  "Void|fragment|Echo of Leeching": "Melee Kills begin health regeneration for the user and allies within ? metres.",
+  "Void|fragment|Echo of Leeching": "Melee Kills begin health regeneration for the user and allies within 12 metres.",
   "Void|fragment|Echo of Obscurity": "Finishers grant Invisibility for 5+2 seconds.",
   "Void|fragment|Echo of Persistence": "Void Buffs applied to the user last longer. Devour: 50% Increased duration. Invisibility: 40% increased duration. Void Overshield: 50% increased duration.",
   "Void|fragment|Echo of Provision": "Grenade Ability Damage grants Melee Energy. Can only activate once per damage instance. Hitting multiple enemies counts as 1 instance. Does not work with Unbreakable.",
@@ -611,7 +611,7 @@ export const COMPENDIUM = {
   "Void|fragment|Echo of Reprisal": "While surrounded by 3+ enemies within 8 meters: Kills grant additional Super Energy. 3 Enemies = +0.3% | 4 = +0.65% | 5 = 1% | 6 = +1.6% | 7 = +2.3%",
   "Void|fragment|Echo of Starvation": "On Orb of Power or Void Breach Pickup: Grants Devour for 5+2.5 seconds.",
   "Void|fragment|Echo of Undermining": "Void Grenades inflict Weaken on hit for 6 [2.5] seconds.",
-  "Void|fragment|Echo of Vigilance": "Upon killing an enemy while at Critical Health: Grants Void Overshield for 5+2.5 seconds. Incurs a 8 second cooldown after activating.",
+  "Void|fragment|Echo of Vigilance": "Upon killing an enemy while at Critical Health: Grants Void Overshield for 5+2.5 seconds. Incurs a 10 second cooldown after activating.",
   "Void|grenade|Axion Bolt": "Scans up to 2 enemies in Line of Sight within 10 metres upon impact, releasing a slow-moving Axion Bolt towards scanned enemies after a 1 second delay.",
   "Void|grenade|Magnetic Grenade": "Attaches to enemies or surfaces, initially exploding after 1.2 seconds of being attached, followed by a secondary explosion after 0.6 seconds.",
   "Void|grenade|Scatter Grenade": "Explodes on impact, dealing 5 [1] damage and releasing 8 submunitions over 4 meters.",
@@ -630,9 +630,9 @@ export const COMPENDIUM = {
   "Void|aspect|Vanishing Step": "Replaces Dodge Animation with a faster, farther traveling Dodge Animation that grants Invisibility for 5+2 seconds.",
   "Void|melee|Shield Bash": "Shared with other Shoulder Charge Abilities: Requires sprinting for 1.25 seconds. Drains 15% Melee Ability Energy if no enemy is hit. Unable to use during slide if user shoots. Guardians directly hit by Shoulder Charge…",
   "Void|melee|Shield Throw": "Hurls a Void Shield forward. Ricochets up to 4 times per throw, attempts to home in towards enemies, and is affected by gravity.",
-  "Void|super|Sentinel Shield": "Light Attack | Drains 4.5% Super Energy per Attack. The Final Hit in the combo drains 2% Super Energy. Grounded 3-Hit Combo, dealing 797 [?] and 856 [?] damage. Airborne 2-Hit Combo, dealing 797 [?] damage The Final…",
+  "Void|super|Sentinel Shield": "Light Attack | Drains 4.5% Super Energy per Attack. The Final Hit in the combo drains 2% Super Energy. Grounded 3-Hit Combo, dealing 797 [?] and 856 [?] damage. Airborne 2-Hit Combo, dealing 797 [?] damage Combo…",
   "Void|super|Twilight Arsenal": "Summons 3 Void Axes and throws them towards the reticle. Axes deal up to 1,250 [?] damage over ? meters on impact, pulling enemies inwards, and explode after 0.6 seconds, dealing up to 1,750 [?] damage and weakening…",
-  "Void|super|Ward of Dawn": "Ward of Dawn: Projects a 8,000 Construct HP Protective Dome with 75??% NEEDS TESTING Damage Resistance against Combatants alongside an internal core with 200 HP. Guardians deal 50% increased damage to the Protective…",
+  "Void|super|Ward of Dawn Bubble": "Ward of Dawn: Projects a 8,000 Construct HP Protective Dome with 75??% NEEDS TESTING Damage Resistance against Combatants alongside an internal core with 200 HP. Guardians deal 50% increased damage to the Protective…",
   "Void|aspect|Bastion": "On Super Cast: Grants allies within 15 metres a 45 HP Void Overshield.",
   "Void|aspect|Controlled Demolition": "Void Ability Damage inflicts Volatile. Volatile Explosions also count as Void Ability Damage.",
   "Void|aspect|Offensive Bulwark": "Grants an additional Shield Throw to Sentinel Shield Super.",
@@ -647,18 +647,18 @@ export const COMPENDIUM = {
   "Void|aspect|Soul Siphon": "On Powered Melee Hit: Replaces Melee Ability with Soul Siphon for 20 seconds.",
   "Stasis|fragment|Whisper of Bonds": "Killing Frozen Enemies creates an Orb of Power that grants 2.5% Super Energy. Incurs a 10 second cooldown after creating an Orb of Power.",
   "Stasis|fragment|Whisper of Chains": "Kills while Frost Armor is active progress a counter that spawns a Small Stasis Shard upon reaching 100%. Rank-And-File = 34% | Elite = 67% | Miniboss+ = 100% | Guardians = ?%",
-  "Stasis|fragment|Whisper of Chill": "Stasis Weapon Kills progress a counter that spawns a Small Stasis Shard upon reaching 100%. Rank-And-File = 34% | Elite = 67% | Miniboss+ = 100% | Guardians = 67% Incurs a 5? second cooldown after creating a Stasis…",
+  "Stasis|fragment|Whisper of Chill": "Stasis Weapon Kills progress a counter that spawns a Small Stasis Shard upon reaching 100%. Rank-And-File = 34% | Elite = 67% | Miniboss+ = 100% | Guardians = 67% Incurs a 5 second cooldown after creating a Stasis…",
   "Stasis|fragment|Whisper of Conduction": "Stasis Shards within 15 metres are pulled towards the user after a 1 second delay.",
   "Stasis|fragment|Whisper of Durance": "Slow Debuff Duration and certain abilities last longer. All affected Slow sources and abilities will have their value with Durance shown in smaller text next to the regular duration or stack amount. Eg: 25 seconds ->…",
   "Stasis|fragment|Whisper of Fissures": "Shattering enemies or destroying Crystals deals an additional damage instance, dealing up to 25 [9] damage in a 10 [8] metre radius. Falloff decreases damage dealt down to a minimum of 15 [4] damage at 10 [8] meters.",
   "Stasis|fragment|Whisper of Fractures": "Grants x1 Frost Armor upon shattering an enemy with Melee Damage.",
-  "Stasis|fragment|Whisper of Hedrons": "Freezing an enemy grants +? Handling, and +30 Health for 11 seconds.",
-  "Stasis|fragment|Whisper of Hunger": "Stasis Shards grant 60% increased Melee Energy. Additive to other sources such as Yearning Echo's Overflowing Coffers's 260% increase.",
-  "Stasis|fragment|Whisper of Impetus": "Upon dealing Powered Melee Damage: Refills all weapons and grants +40 Handling for 5 seconds. Buff duration serves as cooldown.",
+  "Stasis|fragment|Whisper of Hedrons": "Upon freezing an enemy: +30 Health, +30 Mobility, +20 Stability, +15 Aim Assist, and +40 Airborne Effectiveness for 11 seconds. \"buffs handling\" yeah, im sure :)",
+  "Stasis|fragment|Whisper of Hunger": "Small Stasis Shards grant 50% increased Melee Energy. Large Stasis Shards grant 100% increased Melee Energy. Additive to other sources such as Yearning Echo's Overflowing Coffers's 260% increase.",
+  "Stasis|fragment|Whisper of Impetus": "Upon dealing Powered Melee Damage: Refills all weapons and grants +100 Handling for 6 seconds. Buff duration serves as cooldown.",
   "Stasis|fragment|Whisper of Refraction": "Kills against enemies affected by Stasis effects grants Class Ability Energy based on Enemy Rank. 9% = Tier 1 Combatant 13% = Tier 2 Combatant 15% = Guardian 20% = Tier 3 Combatant 30% = Tier 4 Combatant 40% = Miniboss…",
-  "Stasis|fragment|Whisper of Rending": "Primary Ammo Weapons deal 100% increased damage against Stasis Crystals and 50% increased damage against Frozen Enemies. Includes Fighting Lion, Revision Zero, Vex Mythoclast, and their respective alternate fire modes.",
-  "Stasis|fragment|Whisper of Reversal": "While Frost Armor is active: Dealing or receiving Physical Melee Damage applies x10? Slow for ?+? [?+?] seconds. Also applies to Glaive Melee.",
-  "Stasis|fragment|Whisper of Rime": "Enhances Frost Armor, increasing the maximum stack amount to x7 (50% [16?%] DR), and the duration to 6 seconds.",
+  "Stasis|fragment|Whisper of Rending": "Primary Ammo Weapons deal 50% increased damage against Stasis Crystals and 50% increased damage against Frozen Enemies. Includes Fighting Lion, Revision Zero, Vex Mythoclast, and their respective alternate fire modes.",
+  "Stasis|fragment|Whisper of Reversal": "While Frost Armor is active: Dealing or receiving Physical Melee Damage applies x10 Slow for 4+1 [?+?] seconds. Also applies to Glaive Melee.",
+  "Stasis|fragment|Whisper of Rime": "Enhances Frost Armor, increasing the maximum stack amount to x7 (50% [16%, 8% in Super] DR), and the duration to 6 seconds.",
   "Stasis|fragment|Whisper of Shards": "Upon destroying a Stasis Crystal: Grants 500% [150%] Additional Base Grenade Regeneration Rate for 6 seconds, up to a maximum of 11 seconds.",
   "Stasis|fragment|Whisper of Torment": "Upon receiving damage: Grants 7% Grenade Ability Energy. Increased to 12% Grenade Ability Energy while Frost Armor is active. Incurs a 1 second cooldown between Grenade Energy gains.",
   "Stasis|grenade|Coldsnap Grenade": "Directly hitting an enemy inflicts x50 [x?] Slow Stacks for 4+2 seconds. Direct Hits count as Stasis Grenade Ability Damage.",
@@ -667,30 +667,30 @@ export const COMPENDIUM = {
   "Stasis|grenade|Shatter Grenade": "Attaches to enemies, inflicting Freeze [x? Slow] on direct hits. Explodes after ? seconds, dealing up to 325? [?] damage over ? meters and releasing 9 Tracking Stasis Shrapnel in 3 groups of 3, forming a Y shape.…",
   "Stasis|melee|Withering Blade": "Innately has 2 Melee Ability Charges.",
   "Stasis|super|Silence & Squall": "Silence Deals 338 [847] impact damage and freezes enemies within 8.5 metres.",
-  "Stasis|aspect|Grim Harvest": "Picking up Small Stasis Shards restores 10 HP and grants x1 Frost Armor. Picking up Large Stasis Shards restore ? HP and grant x3 Frost Armor.",
+  "Stasis|aspect|Grim Harvest": "Picking up Small Stasis Shards restores 10 [5] HP and grants x1 Frost Armor. Picking up Large Stasis Shards restore 30 [15] HP and grant x3 Frost Armor.",
   "Stasis|aspect|Shatterdive": "[Air Move] activates Shatterdive. Incurs a 4 second cooldown between Shatterdive activations.",
   "Stasis|aspect|Touch of Winter": "Enhances Stasis Grenades.",
   "Stasis|aspect|Winter's Shroud": "Upon inflicting Slow to an enemy: Grants 300% [150%] Additional Base Class Ability Regeneration Rate for 3 seconds.",
   "Stasis|melee|Shiver Strike": "Leaps through the air, performing an extended lunge distance melee upon releasing [Melee Attack]. Shiver Strike shatters Stasis Crystals on contact. Failing to score a hit will refund 80% [40%] Melee Ability Energy.",
   "Stasis|super|Glacial Quake": "Frozen Enemies and Stasis Crystals are dealt 300 Stasis Super Damage every 0.15 seconds on contact, almost instantly shattering them.",
-  "Stasis|aspect|Cryoclasm": "Sliding into Stasis Crystals and Frozen Enemies shatters on contact.",
+  "Stasis|aspect|Cryoclasm": "Sliding into Stasis Crystals and Frozen Enemies shatters on contact. 95% Damage Resist against Shatter Damage while sliding.",
   "Stasis|aspect|Diamond Lance": "Creates a Stasis Lance upon scoring 1 [3] Stasis Weapon Kills, a Stasis Ability Kill, or a Shatter Kill.",
   "Stasis|aspect|Howl of the Storm": "Grants an additional Melee Ability Charge. Howl of the Storm deals 1.5x Damage against Frozen Non-Boss Enemies. Does not apply the 1.5x if Wormgod's Burning Fists is active.",
-  "Stasis|aspect|Tectonic Harvest": "Picking up Small Stasis Shards restores 10 HP and grants x1 Frost Armor. Picking up Large Stasis Shards restore ? HP and grant x3 Frost Armor.",
+  "Stasis|aspect|Tectonic Harvest": "Picking up Small Stasis Shards restores 10 [5] HP and grants x1 Frost Armor. Picking up Large Stasis Shards restore 30 [15] HP and grant x3 Frost Armor.",
   "Stasis|melee|Penumbral Blast": "Sends forth a freezing projectile that automatically detonates after traveling 22 metres.",
   "Stasis|super|Winter's Wrath": "Light Attack | Drains 4.5% Super Energy per twin-shards. Casts two freezing homing twin-shards, one after another. Each projectile deals 11 impact damage and up to 50 [33] splash damage over ? meters to unfrozen…",
   "Stasis|aspect|Bleak Watcher": "Grenade Base Cooldown and Chunk Scalar is set to Glacier Grenade's while this Aspect is equipped.",
   "Stasis|aspect|Frostpulse": "Grants 11% Class Ability Energy upon freezing an enemy.",
-  "Stasis|aspect|Glacial Harvest": "Picking up Small Stasis Shards restores 10 HP and grants x1 Frost Armor. Picking up Large Stasis Shards restore ? HP and grant x3 Frost Armor.",
+  "Stasis|aspect|Glacial Harvest": "Picking up Small Stasis Shards restores 10 [5] HP and grants x1 Frost Armor. Picking up Large Stasis Shards restore 30 [15] HP and grant x3 Frost Armor.",
   "Stasis|aspect|Iceflare Bolts": "Shattering a Frozen Enemy creates a seeker, targeting the closest enemy up to 12 metres away. Seeker detonates upon reaching an enemy or expiring, freezing enemies within 3 [1.75] meters.",
-  "Strand|fragment|Thread of Ascent": "On Grenade Ability Usage: Refills readied weapon. +40? Handling, +40 Reload Speed, 0.925x Reload Duration Multiplier and +30 Airborne Effectiveness for 15 seconds. Incurs a 4 second cooldown between Ammo Refills upon…",
+  "Strand|fragment|Thread of Ascent": "On Grenade Ability Usage: Refills readied weapon. +40 Handling, 0.922x Handling Duration Multiplier, +40 Reload Speed, 0.922x Reload Duration Multiplier and +30 Airborne Effectiveness for 15 seconds. Incurs a 4 second…",
   "Strand|fragment|Thread of Binding": "Super Kills cause the enemy to trigger a damaging Suspending Burst. Suspending Burst deals 108 [?] Damage and inflicts Suspension to enemies within 6 meters.",
   "Strand|fragment|Thread of Continuity": "Strand Debuffs normally last 50% longer. Debuff sources will have their value with Continuity shown in smaller text next to the regular duration.",
-  "Strand|fragment|Thread of Evolution": "Threadling move 30?% faster, travel further, and deal increased damage.",
+  "Strand|fragment|Thread of Evolution": "Threadling move 30?% faster, travel further, and deal 33% [10%] increased damage.",
   "Strand|fragment|Thread of Finality": "Finishers create Threadlings, with the amount scaling with Enemy Rank. Rank-And-File = 1 | Elite = 2 | Miniboss = 3",
-  "Strand|fragment|Thread of Fury": "Upon dealing damage with Tangles: Grants a varying amount of Melee Energy per damage instance. Tier 1 Combatant = 10% | T2 = 18% | T3 = 20% | T4 = 30% | Guardians = 25% Incurs a 1? second cooldown between triggers.",
+  "Strand|fragment|Thread of Fury": "Upon dealing damage with Tangles: Grants a varying amount of Melee Energy per damage instance. Tier 1 Combatant = 10% | T2 = 18% | T3 = 20% | T4 = 30% | Guardians = 25% Incurs a 1 second cooldown between triggers.",
   "Strand|fragment|Thread of Generation": "Upon dealing damage: Grants a variable amount of Grenade Ability Energy. Does not grant Slicewire Grenade Energy.",
-  "Strand|fragment|Thread of Isolation": "Upon scoring multiple Precision Hits within 2 seconds of each: Emits a Severing Burst, inflicting Sever to enemies within ? metres. Incurs a 4 second cooldown upon Severing. Precision Hits during the cooldown will not…",
+  "Strand|fragment|Thread of Isolation": "Upon scoring multiple Precision Hits within 2 seconds of each: Emits a Severing Burst, inflicting Sever to enemies within 3 metres. Incurs a 4 second cooldown upon Severing. Precision Hits during the cooldown will not…",
   "Strand|fragment|Thread of Mind": "Killing Suspended Enemies grants Class Ability Energy based on Enemy Rank. Incurs a 1? second cooldown upon scoring a kill. Tier 1 Combatant = 10% | T2 = 12% | T3 = 15% | T4 = 30% | Guardians = 15%",
   "Strand|fragment|Thread of Propagation": "On Powered Melee Ability Kill: Grants Unraveling Rounds to Strand Weapons for 8 [5] seconds.",
   "Strand|fragment|Thread of Rebirth": "Strand Weapon Kills progress a counter that spawns a variable number of Threadlings upon reaching 100%.",
@@ -710,9 +710,9 @@ export const COMPENDIUM = {
   "Strand|melee|Frenzied Blade": "Innately has 3 Melee Ability Charges. 0 Charges = 1.15x Regeneration Speed | 1 Charge = 1.55x Regeneration Speed | 2 Charges = 1.95x Regeneration Speed. On Prismatic: Penalized with an additional 0.7x Regeneration Speed",
   "Strand|super|Bladefury": "Light Attack Drains 3% Super Energy. Performs a strengthened Frenzied Blade Melee that deals 851 [210] damage and can be infinitely chained. Deals 25% increased damage against Suspended enemies. Attacks 3 times per…",
   "Strand|aspect|Banner of War": "Upon scoring a Sword Kill, Melee Kill, Glaive Melee Kill, Super Light Attack Kill, or Finisher: Raises a Banner of War for 15 seconds, buffing the user and nearby allies within 10 metres. Kills scored by the user or…",
-  "Strand|aspect|Drengr's Lash": "Killing Elementally-Debuffed Enemies grants ?% Class Ability Energy.",
+  "Strand|aspect|Drengr's Lash": "Killing Elementally-Debuffed Enemies grants 10% Class Ability Energy.",
   "Strand|aspect|Flechette Storm": "While sliding: [Melee Ability] leaps into the air, draining 50% Melee Energy, knocking enemies within ? metres back, and dealing 135 [66] damage. Unable to use during slide if user shoots.",
-  "Strand|aspect|Into The Fray": "Upon destroying a Tangle: Releases 3 pulses from where the Tangle was destroyed, restoring 15 HP and granting Woven Mail to the user and allies within 10? metres every 2 seconds.",
+  "Strand|aspect|Into The Fray": "Upon destroying a Tangle: Releases 3 pulses from where the Tangle was destroyed, restoring 15 HP and granting Woven Mail to the user and allies within 10 metres every 2 seconds.",
   "Strand|melee|Arcane Needle": "Innately has 3 Melee Ability Charges. 0 Charges = 1.16x Regeneration Speed | 1 Charge = 1.64x Regeneration Speed | 2 Charges = 2.6x Regeneration Speed On Prismatic: Penalized with an additional 0.7x Regeneration Speed",
   "Strand|super|Needlestorm": "Releases 9 homing projecties, each dealing 783 [?] damage and embedding on hit, exploding after ? seconds into threadlings. Threadlings spawned from Needlestorm deal 368 [?] damage.",
   "Strand|aspect|Mindspun Invocation": "Enhances Strand Grenades:",
@@ -721,24 +721,24 @@ export const COMPENDIUM = {
   "Strand|aspect|Weavewalk": "While airborne and while having at least 1 Melee Ability Charge: [Air Move] grants Weavewalk and instantly consumes 20% Melee Ability Energy.",
   "Prismatic|fragment|Facet of Awakening": "Killing 3 enemies with Elemental Damage within 6 seconds of each, or a Super Kill spawns an Element-Matching Elemental Pickup. Elemental Pickup is determined by the Damage Type of the final kill.",
   "Prismatic|fragment|Facet of Balance": "Killing 3 enemies within 3 seconds of each with Light Damage grants 10% Melee Energy.",
-  "Prismatic|fragment|Facet of Blessing": "Melee Kills begin health regeneration. Effect applies to allies within ? metres while Transcendent.",
+  "Prismatic|fragment|Facet of Blessing": "Melee Kills begin health regeneration. Effect applies to allies within 12 metres while Transcendent.",
   "Prismatic|fragment|Facet of Bravery": "Grenade Kills grant Volatile Rounds to Void Weapons for 11.25 [7.5] seconds.",
-  "Prismatic|fragment|Facet of Command": "Suppressing or Freezing an enemy refills the readied weapon and grants +20? Stability, +? Aim Assist, and +40 Airborne Effectiveness for 11 seconds. Incurs a 4 second cooldown before it can be reactivated.",
+  "Prismatic|fragment|Facet of Command": "Suppressing or Freezing an enemy refills the readied weapon and grants +20 Stability, +15 Aim Assist, and +40 Airborne Effectiveness for 11 seconds. Incurs a 4 second cooldown before it can be reactivated.",
   "Prismatic|fragment|Facet of Courage": "Against enemies inflicted with Stasis or Strand Elemental Debuffs: Light Abilities deal 10% increased damage. Light Powered Melee Abilities deal 50% [10%] increased damage.",
   "Prismatic|fragment|Facet of Dawn": "Powered Melee Hits grant Radiant for 5 seconds.",
   "Prismatic|fragment|Facet of Defiance": "Finishers trigger an Elemental Detonation that deals 135 Super-Matching Elemental Damage and applies a Super-Matching Elemental Debuff to enemies within 7 meters. Arc = Jolt | Solar = x40 Scorch | Void = Volatile…",
   "Prismatic|fragment|Facet of Devotion": "Killing enemies affected by Stasis or Strand Elemental Debuffs grants additional Light Transcendence Energy. Rank-and-File = 1% | Elites = 3% | Minibosses+ = 5% | Guardians = ?%",
-  "Prismatic|fragment|Facet of Dominance": "Void Grenade Ability Damage inflicts Weaken for 6 [?] seconds.",
+  "Prismatic|fragment|Facet of Dominance": "Void Grenade Ability Damage inflicts Weaken for 6 [3] seconds.",
   "Prismatic|fragment|Facet of Generosity": "Kills while Transcendent progress a counter that spawns Orbs of Power that grant 7.15% Super Energy for allies at specific thresholds. Up to a maximum of 4 Orbs of Power can be spawned per Transcendence activation.",
   "Prismatic|fragment|Facet of Grace": "Kinetic Weapon Kills grant an additional 2% [?%] Transcendence energy.",
   "Prismatic|fragment|Facet of Honor": "Picking up Elemental Pickups or destroying a Tangle grants additional Transcendence Energy of the matching alignment.",
   "Prismatic|fragment|Facet of Hope": "Grants Additional Base Class Ability Regeneration Rate based on the amount of active Elemental Buffs. x1 = 40% | x2 = 60%",
-  "Prismatic|fragment|Facet of Justice": "Ability Kills while Transcendent trigger an explosion that deals up to 130 [?] Ability-Matching damage over ? meters",
+  "Prismatic|fragment|Facet of Justice": "Ability Kills while Transcendent trigger an explosion that deals up to 130 [?] Ability-Matching damage over 5 meters.",
   "Prismatic|fragment|Facet of Mending": "Grenade Ability Kills grant Cure x1. Prismatic Grenade Kills grant Cure x2.",
-  "Prismatic|fragment|Facet of Protection": "While within 15 metres of 3 enemies: 15% [?%] Damage Resist. In-Game Description is erroneous, the effect does NOT become increased while Transcendent. Instead, the 15% DR from Protection stacks with Transcendence's…",
+  "Prismatic|fragment|Facet of Protection": "While within 15 metres of 3 enemies: Up to 15% [5%] Damage Resist. 25% [10%] Damage Resist while Transcendent. Buff lingers for 2 seconds. Disabled in Super Ability.",
   "Prismatic|fragment|Facet of Purpose": "Orbs of Power grant Elemental Buffs on pickup, based on the equipped Super.",
   "Prismatic|fragment|Facet of Ruin": "Shattering enemies or destroying Crystals deals an additional damage instance, dealing up to 25 [9] damage in a 10 [8] metre radius. Falloff decreases damage dealt down to a minimum of 17 [4] damage at the maximum…",
-  "Prismatic|fragment|Facet of Sacrifice": "Ability Kills while affected by an Arc, Solar, or Void Elemental Buff grant an additional 1% [?%] Darkness Transcendence Energy.",
+  "Prismatic|fragment|Facet of Sacrifice": "Ability Kills while affected by an Arc, Solar, or Void Elemental Buff grant an additional 1% Darkness Transcendence Energy. Technically filters by Enemy Rank properly, but always results in giving 1% Darkness Energy.",
   "Prismatic|fragment|Facet of Solitude": "Upon scoring a Magazine-Based amount of Precision Hits within 3 seconds of each: The next damage instance from any source within 3 seconds will emit a Severing Burst. Sever Burst inflicts Sever to enemies within 3…",
   "Prismatic|grenade|Hailfire Spike": "Attaches to surfaces or enemies, releasing a torrent of Stasis and Solar energy in a cone up to ? meters away.",
   "Prismatic|grenade|Electrified Snare": "Explosive charged with Arc and Strand energy. Explodes in a supercharged suspending burst, dealing up to 105 [?] damage, and inflicting Suspension to enemies within ? meters. Suspended Enemies are dealt ? damage every…",
@@ -782,7 +782,7 @@ export const COMPENDIUM = {
   "Prismatic|aspect|Consecration": "Solar. While sliding: [Melee Ability] launches a wave of Solar Energy 20 meters forward, dealing 40 [30] damage and inflicting x40+20 Scorch. Only consumes 50% Melee Ability Energy if the slam is not activated. Unable to use…",
   "Prismatic|aspect|Knockout": "Arc. On Melee Kill: Quickly restores a varying amount of Health over 0.1 seconds, begins Health Regeneration and grants Amplified. Rank-and-File = 50 HP | Elite = 75 HP | Miniboss+ = 100 HP | Guardian = 30 HP",
   "Prismatic|aspect|Diamond Lance": "Stasis. Creates a Stasis Lance upon scoring 1 [3] Stasis Weapon Kills, a Stasis Ability Kill, or a Shatter Kill.",
-  "Prismatic|aspect|Drengr's Lash": "Strand. Killing Elementally-Debuffed Enemies grants ?% Class Ability Energy.",
+  "Prismatic|aspect|Drengr's Lash": "Strand. Killing Elementally-Debuffed Enemies grants 10% Class Ability Energy.",
   "Prismatic|super|Song of Flame": "Solar. Song of Flame: Caster is granted +100 Grenade, +100 Melee, +100 Class, Radiant and Scorching Rounds. Weapon Kills by the Caster count as Super Kills. Weapon damage does not count as Ability damage. Allies within 15…",
   "Prismatic|super|Nova Bomb: Cataclysm": "Void. Releases a slowly moving, tracking Nova Bomb that detonates on impact, or upon being detonated, dealing up to 3,241 [?] damage in a 12 meter radius. Nova Bomb has 400 Construct HP. Caster deals 300% increased damage…",
   "Prismatic|super|Stormtrance": "Arc. On Super Cast: Deals up to 690 [?] damage in a 6 meter radius, knocking enemies back, and releases 5 Lightning Seekers around the caster. Lightning Seekers deal 440 [150] damage and inflict jolt for 16 seconds.",
@@ -813,22 +813,22 @@ export const COMPENDIUM = {
     {
      "name": "Press The Advantage",
      "tier": 1,
-     "desc": "Upon breaking a Combatant's Shield: +20 Stability, +20? Handling, and +20 Reload Speed for 10 seconds. Swords receive +20 Guard Resistance."
+     "desc": "Upon breaking a Combatant's Shield: +20 Stability, +20 Handling, and +20 Reload Speed for 10 seconds. Swords receive +20 Guard Resistance."
     },
     {
      "name": "Dielectric",
      "tier": 2,
-     "desc": "On Arc-Debuffed Enemy Kill: Grants x1 Bolt Charge. Upon scoring 3 Arc-Debuffed Enemy Kills within 6 seconds of each: Spawns an Orb of Power that grants 7.15% Super Energy. Restores 40 HP."
+     "desc": "On Arc-Debuffed Enemy Kill: Grants x1 Bolt Charge. Upon scoring 3 Arc-Debuffed Enemy Kills within 6 seconds of each: Spawns an Orb of Power that grants 7.15% Super Energy. Restores 35 HP."
     },
     {
      "name": "Elemental Orbs: Arc",
      "tier": 3,
-     "desc": "Upon scoring 6 [2?] Arc Weapon Kills: Spawns an Arc Elemental Orb. Arc Elemental Orb: Arc Orbs remain on the ground for up to 20 seconds before expiring. Arc Orbs that are picked up can be held for up to 20 seconds. Arc Orbs deal up to…"
+     "desc": "Upon reaching 12 Counter Points through Arc Weapon Kills: Combatant = +2 | Guardian = +4 Arc Weapon Kills have a 20% chance of granting a bonus +1 Spawns an Arc Elemental Orb. Arc Elemental Orb: Arc Orbs remain on the ground for up to 20…"
     },
     {
      "name": "Kinetic Synthesis",
      "tier": 1,
-     "desc": "Dealing Kinetic Weapon Damage and scoring Kinetic Weapon Kills progress a counter, spawning an unique Kinetic Ammo Brick upon reaching 100%. Counter lasts 15s and is refreshed upon dealing Kinetic Weapon Damage. Each damage point grants…"
+     "desc": "Dealing Kinetic Weapon Damage and scoring Kinetic Weapon Kills progress a 125 point counter, spawning an unique Kinetic Ammo Brick upon reaching 100%. Counter that lasts 15s and is refreshed upon dealing Kinetic Weapon Damage. Each damage…"
     },
     {
      "name": "Armorsmith",
@@ -838,12 +838,12 @@ export const COMPENDIUM = {
     {
      "name": "Kinetic Rupture",
      "tier": 3,
-     "desc": "Upon scoring enough Kinetic Weapon Damage Instances against Elite+ Combatants: Spawns a Kinetic Rupture for ? seconds which counts as a Weakspot. Kinetic Ruptures can be damaged, activating after 0.3? seconds of being dealt damage,…"
+     "desc": "Upon scoring enough Kinetic Weapon Damage Instances against Elite+ Combatants: Spawns a Kinetic Rupture for ? seconds which counts as a Weakspot. Incurs a 4 second cooldown before additional Ruptures can spawn. Kinetic Ruptures can be…"
     },
     {
      "name": "Reload at Range",
      "tier": 1,
-     "desc": "Upon scoring a Precision Hit with a Bow or Sniper Rifle: Grants a stack of Reload at Range for ? seconds, up to ? stacks. Reload at Range: x1 | +? Reload Speed x2 | +? Reload Speed x3 | +? Reload Speed"
+     "desc": "Upon scoring a Precision Hit with a Bow or Sniper Rifle: Grants a stack of Reload at Range for 5 seconds, up to 5 stacks. Reload at Range: x1 | +10 Reload Speed and 0.98x Reload Duration Multiplier. x2 | +20 Reload Speed and 0.96x Reload…"
     },
     {
      "name": "Counter Energy",
@@ -863,12 +863,12 @@ export const COMPENDIUM = {
     {
      "name": "Combination Argent Blade",
      "tier": 2,
-     "desc": "Upon swinging, then waiting for 0.5 seconds before swinging again while grounded: Grants Argent Blade for 5 seconds. Buff cannot be refreshed. Argent Blade: 15% Increased Sword Damage +100 Charge Rate"
+     "desc": "Upon swinging, then waiting for 0.6 seconds before swinging again within 1.5 seconds while grounded: Grants Argent Blade for 5 seconds. Buff cannot be refreshed. Argent Blade: 15% Increased Sword Damage +100 Charge Rate"
     },
     {
      "name": "Sword Storm Combo",
      "tier": 3,
-     "desc": "Upon doing 3 Light Attacks followed by a Heavy Attack while grounded: Grants Sword Storm Combo for 5 seconds. Scoring additional Sword Kills refresh the buff. Sword Storm Combo: Automatically deals 103 [?] Sword Kinetic Damage and…"
+     "desc": "Upon performing 3 Light Attacks within 1s of each, followed by a Heavy Attack within 1.3s of the last attack, while grounded: Grants Sword Storm Combo for 5 seconds. Scoring additional Sword Kills refresh the buff. Sword Storm Combo:…"
     },
     {
      "name": "Power from Pain",
@@ -883,7 +883,7 @@ export const COMPENDIUM = {
     {
      "name": "Void Infestation",
      "tier": 3,
-     "desc": "Upon killing a Weakened Enemy: Spawns a tracking projectile that seeks enemies within 15 meters. Projectile deals 87 [?] Void Damage and inflicts Weaken over ? meters."
+     "desc": "Upon killing a Weakened Enemy: Spawns a seeker projectile that seeks enemies within 15 meters. Seeker deals 87 [?] Damage and inflicts Weaken over 1.5 meters."
     },
     {
      "name": "Fierce Proxemics",
@@ -893,12 +893,12 @@ export const COMPENDIUM = {
     {
      "name": "Blinding Jolts",
      "tier": 2,
-     "desc": "On Jolted Enemy Kill: Inflicts Blind to enemies within 8 meters for 10 seconds."
+     "desc": "On Jolted Enemy Kill: Inflicts Blind to enemies within 8 meters for 10 seconds. Incurs a 2 second cooldown between activations."
     },
     {
      "name": "Tazer Tag",
      "tier": 3,
-     "desc": "Upon dealing Arc Melee Damage: Inflicts Jolt and deals 23 Arc DoT every 0.25 seconds. Deals a total of ~800 Arc Damage over 8.75 seconds. Not including Jolt damage! With Jolt, it is 1245 damage."
+     "desc": "Upon dealing Arc Melee Damage: Inflicts Jolt and deals 23 Arc DoT every 0.269 seconds. Deals a total of ~800 Arc Damage over 10 seconds. Not including Jolt damage! With Jolt, it is 1245 damage."
     },
     {
      "name": "Rapid Remedy",
@@ -930,7 +930,7 @@ export const COMPENDIUM = {
     {
      "name": "Threaded Blast",
      "tier": 2,
-     "desc": "Upon destroying a Tangle with Strand Damage: Explosion has an additional damage instance that deals 288 [?] damage, down to 75% damage over a 17 meter radius. Additional damage counts as Tangle Damage for all interactions."
+     "desc": "Upon destroying a Tangle with Strand Damage: Explosion has an additional damage instance that deals 288 [?] damage, down to 75% damage over a 16 meter radius. Additional damage counts as Tangle Damage for all interactions."
     },
     {
      "name": "Radiant Shrapnel",
@@ -940,17 +940,17 @@ export const COMPENDIUM = {
     {
      "name": "Elemental Benevolence",
      "tier": 1,
-     "desc": "Upon bestowing an Elemental Buff to allies: ~15?% Class Ability Energy. Incurs a ? second cooldown PER ALLY after activation."
+     "desc": "Upon bestowing an Elemental Buff to allies: 13% Class Ability Energy. Incurs a 3.5 second cooldown PER ALLY after activation."
     },
     {
      "name": "Cauterized Darkness",
      "tier": 2,
-     "desc": "Upon inflicting a Darkness Debuff on a Non-Boss Combatants: 75% Increased Solar Damage dealt. Indicated by getting Yellow Numbers on Solar Damage. Stacks with other Weaken sources. Incurs a 2? second cooldown between additional Darkness…"
+     "desc": "Upon inflicting a Darkness Debuff on a Non-Boss Combatants: Combatant takes 75% Increased Solar Damage for 20 seconds. Indicated by getting Yellow Numbers on Solar Damage. Stacks with other Weaken sources. Incurs a 2 second cooldown…"
     },
     {
      "name": "Shieldcrush",
      "tier": 3,
-     "desc": "While Frost Armor, Void Overshield, or Woven Mail are active: ?% [?%] Additional Base Melee Recharge Rate 50% [5%] Increased Powered Melee Damage. Also increases Super Melee Damage and Ignition Damage. While Amplified or Radiant are…"
+     "desc": "While Frost Armor, Void Overshield, or Woven Mail are active: 25% [?%] Additional Base Melee Recharge Rate 50% [5%] Increased Powered Melee Damage. Also increases Super Melee Damage and Ignition Damage. While Amplified or Radiant are…"
     },
     {
      "name": "Frost Renewal",
@@ -965,7 +965,7 @@ export const COMPENDIUM = {
     {
      "name": "Elemental Overdrive",
      "tier": 3,
-     "desc": "Upon picking up a Elemental Pickup: 22% [?%] increased Pickup-Matching Weapon Damage for 7 seconds. Displays as Weapon Surge despite stacking multiplicatively with it."
+     "desc": "Upon picking up a Elemental Pickup: 22% [6%] increased Pickup-Matching Weapon Damage for 7 seconds. Displays as Weapon Surge despite stacking multiplicatively with it."
     },
     {
      "name": "Horde Shuttle",
@@ -975,7 +975,7 @@ export const COMPENDIUM = {
     {
      "name": "Shoulder to Shoulder",
      "tier": 2,
-     "desc": "Upon dealing sustained Precision Damage while within 15 meters of 2 allies: 25% Damage Resist (Resist x2) for 10? seconds"
+     "desc": "Upon scoring multiple Precision Hits within 3 seconds of each, while within 15 meters of 2 allies: 25% Damage Resist (Resist x2) for 3 seconds. Retriggering extends the duration to 5 seconds. Precision Hits trigger: (25% of Magazine Size)…"
     },
     {
      "name": "Tangled Web",
@@ -985,12 +985,12 @@ export const COMPENDIUM = {
     {
      "name": "Refresh Threads",
      "tier": 1,
-     "desc": "Upon picking up a Super-Matching Elemental Pickup: 25% Ability Energy to the least-charged Ability. Also triggers with Tangles on Strand. Incurs a 0.3 second cooldown between triggers. Does not trigger on Abilities that have at least 1…"
+     "desc": "Upon picking up a Super-Matching Elemental Pickup: 20% Ability Energy to the least-charged Ability. Also triggers with Tangles on Strand. Incurs a 0.3 second cooldown between triggers. Does not trigger on Abilities that have at least 1…"
     },
     {
      "name": "Elemental Coalescence",
      "tier": 2,
-     "desc": "Upon scoring a random, Pickup-based amount of kills: Spawns a Super-Matching Elemental Pickup. Kills needed to trigger vary per Elemental Pickup. Firesprites, Void Breaches: 4–7 kills. Ionic Trace, Stasis Shards, Tangles: 9–11 kills.…"
+     "desc": "Each kill scored has an 85% chance to count towards a counter. Spawns a Super-Matching Pickup upon reaching 4 points: Kills needed to trigger | Points per Kill: Firesprites, Void Breaches = 4–5 kills | +1 Ionic Trace, Stasis Shards = 8–10…"
     },
     {
      "name": "Frigid Glare",
@@ -1000,12 +1000,12 @@ export const COMPENDIUM = {
     {
      "name": "Pack Tactics",
      "tier": 1,
-     "desc": "Dealing Threadling Damage grants a stack of Pack Tactic for 10 seconds, up to a maximum of 2 stacks. Dealing additional Threadling damage refreshes the buff duration. Pack Tactics x1 | 15% increased Threadling Damage. Pack Tactics x2 |…"
+     "desc": "Threadling Damage grants a stack of Pack Tactic for 10 seconds. Additional Threadling damage refreshes the buff duration. Pack Tactics x1 | 15% increased Threadling Damage. Pack Tactics x2 | 30% Increased Threadling Damage. Threadling…"
     },
     {
      "name": "That Fresh Bullets Smell",
      "tier": 2,
-     "desc": "On Ammo Brick Pickup: Grants Kinetic Weapon Surge for 11 seconds. Special Brick = x2 Kinetic Weapon Surge. Heavy Brick = x3 Kinetic Weapon Surge. Does not overwrite stronger Weapon Surges."
+     "desc": "On Ammo Brick Pickup: Grants Kinetic Weapon Surge for 10 seconds. Special Brick = x2 Kinetic Weapon Surge. Heavy Brick = x3 Kinetic Weapon Surge. Does not overwrite stronger Weapon Surges."
     },
     {
      "name": "Iron Lord's Vigor",
@@ -1015,7 +1015,7 @@ export const COMPENDIUM = {
     {
      "name": "Semi-Auto Striker",
      "tier": 1,
-     "desc": "While at <2 Armor Charges: Upon scoring multiple Precision Hits within 3 seconds of each with Bows, Sniper Rifles, or Scout Rifles: Grants an Armor Charge. Precision Hit Requirement: Scouts = 5 | Bows = 3 | Snipers = 2"
+     "desc": "Upon scoring multiple Precision Hits within 3 [4 Bow] seconds of each with Sniper Rifles, or Scout Rifles while at <2 Armor Charges: Grants an Armor Charge. Precision Hit Requirement: Scouts = 5 | Bows = 3 | Snipers = 2"
     },
     {
      "name": "Energy Acceleration",
@@ -1025,7 +1025,7 @@ export const COMPENDIUM = {
     {
      "name": "Argent Quiver",
      "tier": 3,
-     "desc": "Reloading a bow consumes an Armor Charge to grant 3 stacks of Godslayer Broadheads. Cannot consume Armor Charge or grant stacks while buff is active. While Godslayer Broadhead is active: Grants increased damage and +? Reload Speed. Firing…"
+     "desc": "Reloading a bow consumes an Armor Charge to grant 3 stacks of Godslayer Broadheads. Cannot consume Armor Charge or grant stacks while buff is active. While Godslayer Broadhead is active: Grants increased stacking damage. +50 Reload Speed,…"
     }
    ]
   },
@@ -1037,7 +1037,7 @@ export const COMPENDIUM = {
     {
      "name": "Hold the Line",
      "tier": 1,
-     "desc": "While within 15 meters of 3 enemies, while a Glaive or Machine Gun is readied: +? Stability and +30 Reload Speed for Glaives and Machine Guns. Glaive Projectile/Melee and Machine Gun Kills restore 55 HP. Stat Bonus persist for 5 seconds…"
+     "desc": "While within 15 meters of 3 enemies, while a Glaive or Machine Gun is readied: +35 Stability and +35 Reload Speed for Glaives and Machine Guns. Glaive Projectile/Melee and Machine Gun Kills restore 50 HP. Incurs a 2 second cooldown…"
     },
     {
      "name": "Vile Weave",
@@ -1057,12 +1057,12 @@ export const COMPENDIUM = {
     {
      "name": "Maligned Harvest",
      "tier": 2,
-     "desc": "Upon inflicting Volatile 4 times within 5 seconds of each: The next Void Damage Instance within 10 seconds releases a weakening burst, affecting enemies within 7 metres. Upon inflicting Weaken on a Non-Weakened Enemy: +25 Void Overshield…"
+     "desc": "Upon inflicting Volatile 4 times within 5 seconds of each: The next Void Damage Instance within 10 seconds releases a weakening burst, affecting enemies within 8 metres. Incurs a 3 second cooldown before counter increases again. Upon…"
     },
     {
      "name": "Elemental Supercharger",
      "tier": 3,
-     "desc": "On Exhausted or Severed Enemy Kill with Super-Matching Weapons: Grants 2?% Additional Super Ability Energy."
+     "desc": "On Exhausted or Severed Enemy Kill with Super-Matching Weapons: Grants Additional Super Ability Energy. RnF = 3.56% | Elite = 4.4% | Miniboss+ = 7% | Guardian = 7%? Does not trigger with Sword Kills."
     },
     {
      "name": "Volatile Marksman",
@@ -1077,7 +1077,7 @@ export const COMPENDIUM = {
     {
      "name": "Heavy Ordnance Regeneration",
      "tier": 3,
-     "desc": "Upon scoring 8 Machine Gun damage instances, or 2 Rocket Launcher damage instances within 7 seconds of each: 25% [5%] Damage Resist (Resist x2) for 15.5 seconds 85% Additional Base Grenade and Melee Ability Regeneration Rate for 10…"
+     "desc": "Upon scoring 8 Machine Gun damage instances, or 2 Rocket Launcher damage instances within 7 seconds of each: 25% [5%] Damage Resist (Resist x2) for 10.5 seconds 100% Additional Base Grenade and Melee Ability Regeneration Rate for 10…"
     },
     {
      "name": "Unraveling Orbs",
@@ -1092,27 +1092,27 @@ export const COMPENDIUM = {
     {
      "name": "Defibrillating Blast",
      "tier": 3,
-     "desc": "Upon stunning a Champion: Grants x10 Bolt Charge. Bolt Discharge's Bolt Splash damage portion now inflicts Jolt. Upon triggering a Bolt Discharge: Restores ~55 HP. Begins Critical Health regeneration Does not begin recharging Shields."
+     "desc": "Upon stunning a Champion: Grants x10 Bolt Charge. Bolt Discharge's Bolt Splash damage portion now inflicts Jolt. Upon triggering a Bolt Discharge: Restores 50 HP. Begins Critical Health regeneration Does not begin recharging Shields."
     },
     {
      "name": "Photonic Flare",
      "tier": 1,
-     "desc": "Upon killing an Exhausted or Severed Enemy with Arc Damage: Triggers a blinding burst, blinding enemies within 5? meters. Incurs a 6? second cooldown between activations."
+     "desc": "Upon killing an Exhausted or Severed Enemy with Arc Damage: Triggers a blinding burst, blinding enemies within 8 meters. Incurs a 5 second cooldown between activations."
     },
     {
      "name": "No Bell",
      "tier": 2,
-     "desc": "Upon scoring 2 Glaive Melee Kills within 3 seconds of each: +2 Reserve Ammo to Special Ammo Glaives. Upon blocking damage with a Glaive Shield: 85% [?%] increased Glaive Melee Damage for 6 seconds. Also triggers if an Ally shoots the…"
+     "desc": "Upon scoring 2 Glaive Melee Kills within 3 seconds of each: +2 Reserve Ammo to Special Ammo Glaives. Incurs a 2 second cooldown between activations. Upon blocking damage with a Glaive Shield: 85% [?%] increased Glaive Melee Damage for 6.5…"
     },
     {
      "name": "Void Flux",
      "tier": 3,
-     "desc": "On Weakened Enemy Kill with a Void Weapon: Inflicts Volatile to enemies within ? meters. Elite+? Combatants and Guardians? increase the radius to ? meters."
+     "desc": "On Weakened Enemy Kill with a Void Weapon: Inflicts Volatile to enemies within 6 meters. Elite+ Combatants and Guardians increase the radius to 15 meters. Incurs a 3 second cooldown upon triggering."
     },
     {
      "name": "Elemental Siphon",
      "tier": 1,
-     "desc": "Upon scoring 3 kills within 3 seconds of each using a Kinetic Weapon or a Super-Element Matching Weapon: Creates an Elemental Pickup that matches the equipped Super Ability's element. Upon collecting an Elemental Pickup: Grants 5% [1%]…"
+     "desc": "Upon scoring 3 kills within 3 seconds of each using a Kinetic Weapon or a Super-Element Matching Weapon: Creates an Elemental Pickup that matches the equipped Super Ability's element. Incurs a 0.5 second cooldown upon spawning a Pickup.…"
     },
     {
      "name": "Harsh Refraction",
@@ -1122,22 +1122,22 @@ export const COMPENDIUM = {
     {
      "name": "Limit Break",
      "tier": 3,
-     "desc": "On Super Cast, while at Critical Health or affected by an Element-Matching Buff: 15% Increased Super Ability Damage. One-Off Supers are only buffed for 8 seconds. Roaming Supers are buffed until it runs out. Arc = ↑Amplified ↑Bolt Charge…"
+     "desc": "On Super Cast, while at Critical Health or affected by an Element-Matching Buff: 15% Increased Super Ability Damage. One-Off Supers are only buffed for 7 seconds. Roaming Supers are buffed until it runs out. Arc = ↑Amplified ↑Bolt Charge…"
     },
     {
      "name": "Perpetual Destruction",
      "tier": 1,
-     "desc": "Non-Exotic Rocket Launcher Kills within 2-3? seconds of each progress a counter. Rank-and-File = 25% | Elite = 34% | Miniboss = 100% Upon reaching 100% Counter Progress: Rocket Launchers are granted +1 Ammo. Precision/High-Impact Rockets…"
+     "desc": "Non-Exotic Rocket Launcher Kills within 5 seconds of each progress a counter. Rank-and-File = 25% | Elite = 34% | Miniboss = 100% Upon reaching 100% Counter Progress: Rocket Launchers are granted +1 Ammo. Precision/High-Impact Rockets (or…"
     },
     {
      "name": "Gold from Lead",
      "tier": 2,
-     "desc": "Upon picking up 5–6 Special Ammo Bricks: Generates 8% Heavy Ammo, rounded up. Pickup Counter is reset on death. Not affected by Scavenger Mods. Does not function in the Crucible."
+     "desc": "Upon picking up a 7th Special Ammo Bricks: Generates 8% Heavy Ammo, rounded up. Pickup Counter is reset on death. Not affected by Scavenger Mods. Does not function in the Crucible."
     },
     {
      "name": "To Shreds",
      "tier": 3,
-     "desc": "Upon scoring 6 weapon damage instances against Severed Enemies: Inflicts Unravel. On Severed Enemy Kill: Releases 3 healing pulses on Enemy Death Location, restoring 15 HP and granting Woven Mail for 10 seconds to the user and allies…"
+     "desc": "Upon scoring 6 weapon damage instances within 7 seconds of each against Severed Enemies: Inflicts Unravel. On Severed Enemy Kill: Releases 3 healing pulses on Enemy Death Location, Pulses restore 15 HP and grant Woven Mail for 10 seconds…"
     }
    ]
   },
@@ -1149,7 +1149,7 @@ export const COMPENDIUM = {
     {
      "name": "Wind Chill",
      "tier": 1,
-     "desc": "Upon scoring multiple non-simultaneous Stasis Weapon Damage instances within 3 seconds of each: Grants a stack of Frost Armor. Incurs a 0.45s cooldown between triggers. Additional hits during this time do not count. Counter resets on…"
+     "desc": "Upon scoring multiple non-simultaneous Stasis Weapon Damage instances within 3 seconds of each: Grants a stack of Frost Armor. Incurs a 0.5s cooldown between triggers. Additional hits during this time do not count. Counter resets on stow.…"
     },
     {
      "name": "Frost Renewal",
@@ -1159,7 +1159,7 @@ export const COMPENDIUM = {
     {
      "name": "Brain Freeze",
      "tier": 3,
-     "desc": "Frozen Enemies inflict x? Slow to enemies within 4? meters that aren't affected by Stasis Debuffs."
+     "desc": "Frozen Enemies inflict x40 Slow to enemies within 4.5 meters that aren't affected by Stasis Debuffs."
     },
     {
      "name": "Crystalline Converter",
@@ -1169,12 +1169,12 @@ export const COMPENDIUM = {
     {
      "name": "Hail The Storm",
      "tier": 2,
-     "desc": "Upon shattering a Stasis Crystal: Releases 5 Homing Ice Shards in a * pattern, each dealing 46 damage and inflicting x? [x10] Slow for ? seconds. Shards are spread uniformally, with one shard going towards the closest enemy and the others…"
+     "desc": "Upon shattering a Stasis Crystal: Releases 5 Homing Ice Shards in a * pattern, each dealing 46 damage and inflicting x15 [x10] Slow for 2 seconds. Shards are spread uniformally, with one shard going towards the closest enemy and the…"
     },
     {
      "name": "Supernova",
      "tier": 3,
-     "desc": "On Void Breach Pickup: The next Void Damage Instance within 10 seconds releases a weakening burst, inflicting Weaken to enemies within 5? metres."
+     "desc": "On Void Breach Pickup: The next Void Damage Instance within 10 seconds releases a weakening burst, inflicting Weaken to enemies within 8 metres."
     },
     {
      "name": "Total Carnage",
@@ -1204,12 +1204,12 @@ export const COMPENDIUM = {
     {
      "name": "Served Cold",
      "tier": 3,
-     "desc": "Stasis Shards additionally grant 10% Class Energy. Void Breaches additionally grant 10?% Melee Energy."
+     "desc": "Stasis Shards additionally grant 10% Class Energy. Void Breaches additionally grant 10% Melee Energy."
     },
     {
      "name": "Trace Evidence",
      "tier": 1,
-     "desc": "Upon scoring 2 Precision Hits within 1 second of each against Arc-Debuffed Enemies, OR upon scoring 3 Arc-Debuffed Enemy Kills within 3 seconds of each: Spawns an Ionic Trace. Incurs a 4 second cooldown between Ionic Trace spawns. On…"
+     "desc": "Upon scoring 2 Precision Hits within 1 second of each against Arc-Debuffed Enemies, OR upon scoring 3 Arc-Debuffed Enemy Kills within 3 seconds of each: Spawns an Ionic Trace. Incurs a 5 second cooldown between Ionic Trace spawns. On…"
     },
     {
      "name": "Retinal Burn",
@@ -1224,7 +1224,7 @@ export const COMPENDIUM = {
     {
      "name": "The Thick of It",
      "tier": 1,
-     "desc": "While within 15 meters of 3 enemies: +35? Handling and +? Charge Rate. Scoring 3 Kills grants a stack of Armor Charge. Condition lingers for 1.5 seconds once criteria isn't met."
+     "desc": "While within 15 meters of 3 enemies: +30 Handling and 0.9x Handling Duration Multiplier Swords receive +30 Charge Rate. Scoring 3 Kills within 4s of each grants a stack of Armor Charge. Condition lingers for 1.5 seconds once criteria…"
     },
     {
      "name": "Curative Orbs",
@@ -1239,12 +1239,12 @@ export const COMPENDIUM = {
     {
      "name": "Killing Breeze",
      "tier": 1,
-     "desc": "Upon scoring 3 Weapon Kills within 3 seconds of each: +50? Mobility for 7 seconds. Buff can be refreshed by retriggering it."
+     "desc": "Weapon Kills within 3 seconds of each progress a Counter. Upon reaching 100% Counter Progress: RnF, Elite = 34% | Miniboss+ = 50% | Guardians = 50% +40 Mobility for 7 seconds. Buff can be refreshed by retriggering it."
     },
     {
      "name": "Void Renewal",
      "tier": 2,
-     "desc": "While Devour is active: Void Weapon Kills progress a counter that spawns a Void Breach upon reaching 100%. RnF = 16.7% | Elite = 34% | Miniboss+ = 50% | Guardians = ?% On Void Breach Pickup: +? Handling and +? Reload Speed for ? seconds.…"
+     "desc": "While Devour is active: Void Weapon Kills progress a counter that spawns a Void Breach upon reaching 100%. RnF = 16.7% | Elite = 34% | Miniboss+ = 50% | Guardians = ?% On Void Breach Pickup: +20 Handling and +20 Reload Speed for 10…"
     },
     {
      "name": "Old God's Rite",
@@ -1271,17 +1271,17 @@ export const COMPENDIUM = {
     {
      "name": "Prismatic Transfer",
      "tier": 3,
-     "desc": "On Super Cast: Allies within 15 meters with a Super Element different from the caster's receive 20% [10%] increased damage for 10 [5] seconds. Damage buff is not refreshable. Doesn't stack with Radiant or other similar empowering buffs."
+     "desc": "On Super Cast: Allies within 30 meters with a Super Element different from the caster's receive 20% [10%] increased damage for 10 [5] seconds. Damage buff is not refreshable. Doesn't stack with Radiant or other similar empowering buffs."
     },
     {
      "name": "Energy Diffusion Substrate",
      "tier": 1,
-     "desc": "5%? Damage Resist against Combatants."
+     "desc": "10% Damage Resist against Combatants."
     },
     {
      "name": "Blade Stamina",
      "tier": 2,
-     "desc": "Upon scoring 3 Combatant Kills within 5 seconds of each with a Sword: Generates +3 Ammo. Praxic Blade and Ergo Sum receive +2 Ammo instead."
+     "desc": "Upon scoring 3 Combatant Kills within 5 seconds of each with a Sword: Generates +3 Ammo. Praxic Blade and Ergo Sum receive +2 Ammo instead. Incurs a 1 second cooldown upon triggering."
     },
     {
      "name": "Argent Blade",
@@ -1291,12 +1291,12 @@ export const COMPENDIUM = {
     {
      "name": "Creeping Chill",
      "tier": 1,
-     "desc": "Upon scoring a Stasis Kill against a Stasis-Debuffed Enemy: Triggers a Slowing Burst over 6 meters. Slowing Burst Inflicts x20 Slow for 2?+? seconds to enemies. Grants x? Frost Armor to the user and allies. Has no effect."
+     "desc": "Upon scoring a Stasis Kill against a Stasis-Debuffed Enemy: Triggers a Slowing Burst over 6 meters. Slowing Burst Inflicts x10 Slow for 2+? seconds to enemies. Grants x? Frost Armor to the user and allies. Does not trigger."
     },
     {
      "name": "Void Hegemony",
      "tier": 2,
-     "desc": "While a Void or Prismatic Subclass is equipped: Killing Weakened Enemies grants 15 Overshield HP."
+     "desc": "While a Void or Prismatic Subclass is equipped: Upon killing a Weakened Enemy: 15 Overshield HP for 10+5 [5+2.5] seconds."
     },
     {
      "name": "Expanding Abyss",
@@ -1306,7 +1306,7 @@ export const COMPENDIUM = {
     {
      "name": "Press The Advantage",
      "tier": 1,
-     "desc": "Upon breaking a Combatant's Shield: +20 Stability, +20? Handling, and +20 Reload Speed for 10 seconds. Swords receive +20 Guard Resistance."
+     "desc": "Upon breaking a Combatant's Shield: +20 Stability, +20 Handling, and +20 Reload Speed for 10 seconds. Swords receive +20 Guard Resistance."
     },
     {
      "name": "Radiant Orbs",
@@ -1316,12 +1316,12 @@ export const COMPENDIUM = {
     {
      "name": "Shieldcrush",
      "tier": 3,
-     "desc": "While Frost Armor, Void Overshield, or Woven Mail are active: ?% [?%] Additional Base Melee Recharge Rate 50% [5%] Increased Powered Melee Damage. Also increases Super Melee Damage and Ignition Damage. While Amplified or Radiant are…"
+     "desc": "While Frost Armor, Void Overshield, or Woven Mail are active: 25% [?%] Additional Base Melee Recharge Rate 50% [5%] Increased Powered Melee Damage. Also increases Super Melee Damage and Ignition Damage. While Amplified or Radiant are…"
     },
     {
      "name": "Threaded Blast",
      "tier": 1,
-     "desc": "Upon destroying a Tangle with Strand Damage: Explosion has an additional damage instance that deals 288 [?] damage, down to 75% damage over a 17 meter radius. Additional damage counts as Tangle Damage for all interactions."
+     "desc": "Upon destroying a Tangle with Strand Damage: Explosion has an additional damage instance that deals 288 [?] damage, down to 75% damage over a 16 meter radius. Additional damage counts as Tangle Damage for all interactions."
     },
     {
      "name": "Bad Amplitude",
@@ -1331,17 +1331,17 @@ export const COMPENDIUM = {
     {
      "name": "Transference",
      "tier": 3,
-     "desc": "While Transcendent: 10% Increased Grenade and Melee Damage. After Transcendence ends: Each Weapon Kill scored grants 4.2% Light and Darkness Energy. Grants up to 50% Light/Dark Energy after 12 kills."
+     "desc": "While Transcendent: 10% Increased Grenade and Melee Damage. After Transcendence ends: Each Weapon Kill scored grants 4.17% Light and Darkness Energy. Grants up to 50% Light/Dark Energy after 12 kills."
     },
     {
      "name": "Incendiary Rifle Rounds",
      "tier": 1,
-     "desc": "Upon scoring a Solar Sniper Rifle Precision Hit: Inflicts x30+15 Scorch. Unaffected by Weapon Frame or Ammo Type."
+     "desc": "Upon scoring a Solar Sniper Rifle Precision Hit: Inflicts x30+15 Scorch. Incurs a 0.25 second cooldown after triggering. Unaffected by Weapon Frame or Ammo Type."
     },
     {
      "name": "Solar Fulmination",
      "tier": 2,
-     "desc": "Ignitions deal an additional damage instance. Fulmination deal 171 [30] Solar Damage in a 12? meter radius. Fulminations count as an Ignition and don't [do] have damage falloff. Fulmination Damage can be scaled by Ignition buffs (Dawn…"
+     "desc": "Ignitions deal an additional damage instance. Fulmination deal 171 [30] Solar Damage in a 12 meter radius. Fulminations count as an Ignition and don't [do] have damage falloff. Fulmination Damage can be scaled by Ignition buffs (Dawn…"
     },
     {
      "name": "Sniper's Meditation",
@@ -1351,7 +1351,7 @@ export const COMPENDIUM = {
     {
      "name": "Sustained Fire",
      "tier": 1,
-     "desc": "Upon scoring 10 Auto Rifle Hits within 1.5 seconds of each against a single Combatant: Resist x2 (25% DR) for 6 seconds. Buff is refreshable and persists through stow. Support Autos can also trigger the buff by healing injured allies."
+     "desc": "Upon scoring 10 Auto Rifle Hits within 1.5 seconds of each against a single Combatant: Resist x2 (25% DR) for 6 seconds. Buff is refreshable and persists through stow. Incurs a 2 second cooldown upon triggering. Support Auto Rifles can…"
     },
     {
      "name": "Targeting Autoloader",
@@ -1388,17 +1388,17 @@ export const COMPENDIUM = {
     {
      "name": "Torch",
      "tier": 1,
-     "desc": "While Radiant: 5% Increased Weapon Damage against Non-Boss Combatants that are affected by Strand or Stasis debuffs. Strand Debuffs: Unraveled, Severed, Suspended Stasis Debuffs: Slowed, or Frozen."
+     "desc": "While Radiant: 5% Increased Weapon Damage against Non-Boss Combatants that are affected by Strand or Stasis debuffs. 20% Increased Weapon Damage against Stasis Crystals and Tangles. Strand Debuffs: Unraveled, Severed, Suspended Stasis…"
     },
     {
      "name": "Pillar of Ice",
      "tier": 2,
-     "desc": "Upon killing a Frozen Enemy: Spawns 1 Stasis Crystals. Bosses spawn 2 Stasis Crystals. Crystals are spawned close to where the enemy dies."
+     "desc": "Upon killing a Frozen Enemy: Spawns 1 Stasis Crystals. Bosses spawn 2 Stasis Crystals. Crystals are spawned close to where the enemy dies. Incurs a 0.3 second cooldown between triggers."
     },
     {
      "name": "Hail The Storm",
      "tier": 3,
-     "desc": "Upon shattering a Stasis Crystal: Releases 5 Homing Ice Shards in a * pattern, each dealing 46 damage and inflicting x? [x10] Slow for ? seconds. Shards are spread uniformally, with one shard going towards the closest enemy and the others…"
+     "desc": "Upon shattering a Stasis Crystal: Releases 5 Homing Ice Shards in a * pattern, each dealing 46 damage and inflicting x15 [x10] Slow for 2 seconds. Shards are spread uniformally, with one shard going towards the closest enemy and the…"
     },
     {
      "name": "Heart of the Flame",
@@ -1413,7 +1413,7 @@ export const COMPENDIUM = {
     {
      "name": "Rays of Precision",
      "tier": 3,
-     "desc": "While Radiant: Solar Precision Kills on Combatants cause an Ignition."
+     "desc": "While Radiant: Solar Precision Kills on Combatants trigger an Ignition."
     },
     {
      "name": "Armorsmith",
@@ -1433,7 +1433,7 @@ export const COMPENDIUM = {
     {
      "name": "Wished Into Being",
      "tier": 1,
-     "desc": "While Super Energy is above 60% but not fully charged: Ability Kills spawn 3 Orbs of Power. Orbs of Power grant 7.15% Super Energy each. Incurs a 30 second cooldown between spawning orbs. Works with Roaming Supers as long as Super Energy…"
+     "desc": "While Super Energy is between 60%–99%: Ability Kills spawn 3 Orbs of Power. Orbs of Power grant 5.25% Super Energy each. Incurs a 30 second cooldown between spawning orbs. Works while in a Roaming Super as long as Super Energy is above 60%."
     },
     {
      "name": "Dragon's Bite",
@@ -1443,7 +1443,7 @@ export const COMPENDIUM = {
     {
      "name": "Argent Ordnance",
      "tier": 3,
-     "desc": "Firing a Rocket Launcher consumes x1 Armor Charge to grant Godslayer Warheads for 4.5 seconds: Godslayer Warheads: 15% Increased Damage. Stacks with everything. +? Reload Speed and 0.?x Reload Duration Multiplier. Does not consume…"
+     "desc": "Firing a Rocket Launcher consumes x1 Armor Charge to grant Godslayer Warheads for 4.5 seconds: Godslayer Warheads: 15% Increased Damage. Stacks with everything. +100 Reload Speed and +20 Handling. Does not consume additional Armor Charges…"
     },
     {
      "name": "Kindling Trigger",
@@ -1453,7 +1453,7 @@ export const COMPENDIUM = {
     {
      "name": "Creeping Chill",
      "tier": 2,
-     "desc": "Upon scoring a Stasis Kill against a Stasis-Debuffed Enemy: Triggers a Slowing Burst over 6 meters. Slowing Burst Inflicts x20 Slow for 2?+? seconds to enemies. Grants x? Frost Armor to the user and allies. Has no effect."
+     "desc": "Upon scoring a Stasis Kill against a Stasis-Debuffed Enemy: Triggers a Slowing Burst over 6 meters. Slowing Burst Inflicts x10 Slow for 2+? seconds to enemies. Grants x? Frost Armor to the user and allies. Does not trigger."
     },
     {
      "name": "Frigid Glare",
@@ -1463,17 +1463,17 @@ export const COMPENDIUM = {
     {
      "name": "Blast Radius",
      "tier": 1,
-     "desc": "Upon scoring 2 Kills within ? seconds of each with Grenade Launchers or Rocket Launchers: Grants a stack of Armor Charge."
+     "desc": "Upon scoring 2 Kills within 0.2 seconds of each with Grenade Launchers or a single Rocket Launcher Kill: Grants a stack of Armor Charge."
     },
     {
      "name": "Perpetual Destruction",
      "tier": 2,
-     "desc": "Non-Exotic Rocket Launcher Kills within 2-3? seconds of each progress a counter. Rank-and-File = 25% | Elite = 34% | Miniboss = 100% Upon reaching 100% Counter Progress: Rocket Launchers are granted +1 Ammo. Precision/High-Impact Rockets…"
+     "desc": "Non-Exotic Rocket Launcher Kills within 5 seconds of each progress a counter. Rank-and-File = 25% | Elite = 34% | Miniboss = 100% Upon reaching 100% Counter Progress: Rocket Launchers are granted +1 Ammo. Precision/High-Impact Rockets (or…"
     },
     {
      "name": "To Shreds",
      "tier": 3,
-     "desc": "Upon scoring 6 weapon damage instances against Severed Enemies: Inflicts Unravel. On Severed Enemy Kill: Releases 3 healing pulses on Enemy Death Location, restoring 15 HP and granting Woven Mail for 10 seconds to the user and allies…"
+     "desc": "Upon scoring 6 weapon damage instances within 7 seconds of each against Severed Enemies: Inflicts Unravel. On Severed Enemy Kill: Releases 3 healing pulses on Enemy Death Location, Pulses restore 15 HP and grant Woven Mail for 10 seconds…"
     }
    ]
   },
@@ -1485,12 +1485,12 @@ export const COMPENDIUM = {
     {
      "name": "Improved Unraveling",
      "tier": 1,
-     "desc": "Unraveling Threads deal 15% increased damage."
+     "desc": "Unraveling Threads deal 15% [10%] increased damage."
     },
     {
      "name": "Strand Soldier",
      "tier": 2,
-     "desc": "Upon receiving Woven Mail, while on a Strand or Prismatic Subclass: Grants Unraveling Rounds for 8 seconds."
+     "desc": "Upon receiving Woven Mail, while on a Strand or Prismatic Subclass: Grants Unraveling Rounds for 10 seconds."
     },
     {
      "name": "Conductive Cosmic Needle",
@@ -1520,12 +1520,12 @@ export const COMPENDIUM = {
     {
      "name": "Protective Breach",
      "tier": 2,
-     "desc": "On Void Breach Pickup: +45 Void Overshield for 10+5 seconds."
+     "desc": "On Void Breach Pickup: +45 Void Overshield for 10+5 [5+?] seconds."
     },
     {
      "name": "Supernova",
      "tier": 3,
-     "desc": "On Void Breach Pickup: The next Void Damage Instance within 10 seconds releases a weakening burst, inflicting Weaken to enemies within 5? metres for 8 seconds."
+     "desc": "On Void Breach Pickup: The next Void Damage Instance within 10 seconds releases a weakening burst, inflicting Weaken to enemies within 8 metres for 8 seconds."
     },
     {
      "name": "Amped Up",
@@ -1540,7 +1540,7 @@ export const COMPENDIUM = {
     {
      "name": "Squad Goals",
      "tier": 3,
-     "desc": "On Finisher: Allies within ? metres are bestowed an Elemental Buff: While Amplified is active: Amplified for 15 seconds. While Devour is active: Devour for 5 seconds. While Woven Mail is active: Woven Mail for 10 seconds. Can only bestow…"
+     "desc": "On Finisher: Allies within 15 metres are bestowed an Elemental Buff: While Amplified is active: Amplified for 15 seconds. While Devour is active: Devour for 5 seconds. While Woven Mail is active: Woven Mail for 10 seconds. Can only bestow…"
     },
     {
      "name": "Thunderous Retort",
@@ -1550,17 +1550,17 @@ export const COMPENDIUM = {
     {
      "name": "Bricks from Beyond",
      "tier": 2,
-     "desc": "Every 3? Elite+ Void Weapon Kills: 50?% Heavy Ammo Progress to the user and allies within ? meters."
+     "desc": "Every 3 Elite+ Void Weapon Kills: 35% Heavy Ammo Progress to the user and allies within 15 meters. Incurs a 1 second cooldown per trigger."
     },
     {
      "name": "Lightning Strikes Twice",
      "tier": 3,
-     "desc": "On Arc Grenade Ability Usage: 130% Additional Grenade Base Recharge Rate for 5 seconds. Arc Kills increase the buff duration by +3? seconds, up to 20 seconds."
+     "desc": "On Arc Grenade Ability Usage: 130% Additional Grenade Base Recharge Rate for 5 seconds. Arc Kills increase the buff duration by +3 seconds, up to 20 seconds."
     },
     {
      "name": "Sustained Fire",
      "tier": 1,
-     "desc": "Upon scoring 10 Auto Rifle Hits within 1.5 seconds of each against a single Combatant: Resist x2 (25% DR) for 6 seconds. Buff is refreshable and persists through stow. Support Autos can also trigger the buff by healing allies."
+     "desc": "Upon scoring 10 Auto Rifle Hits within 1.5 seconds of each against a single Combatant: Resist x2 (25% DR) for 6 seconds. Buff is refreshable and persists through stow. Incurs a 2 second cooldown upon triggering. Support Autos can also…"
     },
     {
      "name": "Overload Grenades",
@@ -1570,7 +1570,7 @@ export const COMPENDIUM = {
     {
      "name": "Passive Aggressive Guard",
      "tier": 3,
-     "desc": "While a Glaive is readied: 50% Damage Resist against Combatants within ? meters."
+     "desc": "While a Glaive is readied and loaded: 50% Damage Resist against Combatants within 20 meters."
     },
     {
      "name": "Shatter Orbs",
@@ -1597,7 +1597,7 @@ export const COMPENDIUM = {
     "perk": "Vanishing Execution",
     "slot": "Helmet",
     "synergy": "Void",
-    "brief": "On Powered Melee Kill or Finisher: Grants Void Invisibility and restores 67 Health. (Finishers) increase the duration of the Void Invisibility by +3 seconds."
+    "brief": "On Powered Melee Kill or Finisher: Grants Void Invisibility and restores 67 Health. Finishers count as the next tier."
    },
    {
     "name": "Athrys's Embrace",
@@ -1625,7 +1625,7 @@ export const COMPENDIUM = {
     "perk": "Parting Gift",
     "slot": "Legs",
     "synergy": null,
-    "brief": "On Class Ability Usage: Drops a Parting Gift that explodes after 1.5 seconds, dealing 440 [120] damage over 7.5 metres. Detonates instantly on contact with surface or enemy."
+    "brief": "On Class Ability Usage: Drops a Parting Gift that explodes after 1.5 seconds, dealing 440 [120] damage over 7 metres. Detonates instantly on contact with surface or enemy."
    },
    {
     "name": "Caliban's Hand",
@@ -1653,7 +1653,7 @@ export const COMPENDIUM = {
     "perk": "Wraithmetal Mail",
     "slot": "Chest",
     "synergy": null,
-    "brief": "Passively grants +10 Stability and 0.?x Ready Duration Multiplier."
+    "brief": "Passively grants +10 Stability, +25 Handling, and 0.95x Ready/Stow Duration Multiplier."
    },
    {
     "name": "Foetracer",
@@ -1674,14 +1674,14 @@ export const COMPENDIUM = {
     "perk": "Rapid Cooldown",
     "slot": "Legs",
     "synergy": "Stasis",
-    "brief": "While Sprinting: 2x Grenade and Melee Regeneration Speed | 100% Additional Base Grenade/Melee Regeneration Rate 100% [200%] Additional Base Class Ability Regeneration Rate. Grants a stack of Frost Armor every 3 [6] seconds. Cannot stack…"
+    "brief": "While Sprinting: 2x Grenade and Melee Regeneration Speed | 100% Additional Base Grenade/Melee Regeneration Rate 100% [200%] Additional Base Class Ability Regeneration Rate."
    },
    {
     "name": "Gemini Jester",
     "perk": "Misdirection",
     "slot": "Legs",
     "synergy": null,
-    "brief": "On Class Ability Usage: Inflicts Misdirection to enemies within 10 metres."
+    "brief": "On Class Ability Usage: Inflicts Misdirection to enemies [and deals 1 non-lethal damage to Guardians] within 23 meters."
    },
    {
     "name": "Graviton Forfeit",
@@ -1702,7 +1702,7 @@ export const COMPENDIUM = {
     "perk": "Roving Assassin",
     "slot": "Chest",
     "synergy": "Void",
-    "brief": "Upon Void Invisibility ending, while within 15 meters of an enemy: Triggers a Snare Bomb on the user. Incurs a 5 second cooldown between activations. Does not interact with Trapper's Ambush."
+    "brief": "On Void Invisibility End, while within 15 meters of an enemy: Triggers a Snare Bomb on the user that covers a 5 meter radius. Incurs a 5 second cooldown between activations. Does not interact with Trapper's Ambush."
    },
    {
     "name": "Gyrfalcon's Hauberk",
@@ -1786,7 +1786,7 @@ export const COMPENDIUM = {
     "perk": "Adamantine Brace",
     "slot": "Gauntlets",
     "synergy": "Stasis",
-    "brief": "Passively grants +40 Airborne Effectiveness and +10 Draw Time to Bows. +10 Draw Time is equivalent to Draw Time Masterwork."
+    "brief": "Passively grants +40 Airborne Effectiveness, +10 Draw Time, and 50% Flinch Resist to Bows. +10 Draw Time is equivalent to Draw Time Masterwork."
    },
    {
     "name": "Omnioculus",
@@ -1800,14 +1800,14 @@ export const COMPENDIUM = {
     "perk": "Scissor Fingers",
     "slot": "Chest",
     "synergy": "Solar",
-    "brief": "Grants an extra Melee Charge to Solar Melee Abilities. All Melee Charges are recharged simultaneously. Does NOT recharge all Melee Charges if Melee Abilities have been used in the last ? seconds. (Eg: Both are recharged on Gambler's Dodge)"
+    "brief": "Grants an extra Melee Charge to Solar Melee Abilities. All Melee Charges are recharged simultaneously. (Eg: Both are recharged on Gambler's Dodge) Solar Melee Abilities can be reused 5% earlier. Does NOT recharge all Melee Charges if…"
    },
    {
     "name": "Orpheus Rig",
     "perk": "Uncanny Arrows",
     "slot": "Legs",
     "synergy": null,
-    "brief": "For each enemy that gets tethered to a Deadfall anchor: Grants 10% Grenade, Melee, and Class Ability Energy. Refunds X% Super Energy, up to a maximum of 50% Super Energy."
+    "brief": "Enhances Shadowshot Super Abilities."
    },
    {
     "name": "Raiden Flux",
@@ -1821,7 +1821,7 @@ export const COMPENDIUM = {
     "perk": "Mobius Conduit",
     "slot": "Chest",
     "synergy": "Arc",
-    "brief": "Upon casting Gathering Storm: Enemies within ? meters are struck by lightning, receiving 650 [?] damage and becoming jolted. Caster and allies within ? meters are granted Amplified."
+    "brief": "Upon casting Gathering Storm: Enemies within ? meters are struck by lightning, receiving 650 [?] damage and inflicting jolt. Caster and allies within ? meters are granted Amplified."
    },
    {
     "name": "Radiant Dance Machines",
@@ -1842,21 +1842,21 @@ export const COMPENDIUM = {
     "perk": "Nightmare Fuel",
     "slot": "Gauntlets",
     "synergy": "Strand",
-    "brief": "On Powered Melee/Grapple Melee Kill or Finisher: Grants Nightmare Fuel for 7 seconds. Nightmare Fuel | 35% [20%] increased damage, +? Handling and +50 Airborne Effectiveness. Refills Stowed Weapons. Does not stack with Empowering Buffs."
+    "brief": "On Powered Melee/Grapple Melee Kill or Finisher: Grants Nightmare Fuel for 7 seconds. Nightmare Fuel | 35% [20%] increased damage, +100 Handling and +50 Airborne Effectiveness. Refills/Dissipates Stowed Weapons. Does not stack with…"
    },
    {
     "name": "Shards of Galanor",
     "perk": "Sharp Edges",
     "slot": "Gauntlets",
     "synergy": "Solar",
-    "brief": "Solar Melee Ability Kills grant 2.5% to 5% Blade Barrage Super Energy, depending on Enemy Rank."
+    "brief": "Solar Melee Ability Kills grant 5% Blade Barrage Super Energy, up to once every 3 seconds."
    },
    {
     "name": "Shinobu's Vow",
     "perk": "New Tricks",
     "slot": "Gauntlets",
     "synergy": "Arc",
-    "brief": "Grants an extra Skip Grenade Charge. Grants ?% Skip Grenade Ability Energy per Bolt Charge stack gained."
+    "brief": "Grants an extra Skip Grenade Charge. Grants 5% Skip Grenade Ability Energy per Bolt Charge stack gained."
    },
    {
     "name": "The Sixth Coyote",
@@ -1912,7 +1912,7 @@ export const COMPENDIUM = {
     "perk": "Foebreaker Chant",
     "slot": "Gauntlets",
     "synergy": null,
-    "brief": "Upon scoring 4 Precision Hits within 3 seconds of each: +30 Reload Speed, 0.85x Reload Duration Multiplier, and +40? Handling for 10 seconds."
+    "brief": "Upon scoring 4 Precision Hits within 3 seconds of each: +30 Reload Speed, 0.85x Reload Duration Multiplier, +30 Handling, and 0.8x Handling Duration Multiplier for 10 seconds."
    }
   ],
   "Titan": [
@@ -1935,7 +1935,7 @@ export const COMPENDIUM = {
     "perk": "Auto-Loading Link",
     "slot": "Chest",
     "synergy": null,
-    "brief": "Passively grants +30 Airborne Effectiveness to Auto Rifles and Machine Guns. Readied Auto Rifles and Machine Guns refill 10% of their Magazine every 1.5 seconds."
+    "brief": "Passively grants +30 Airborne Effectiveness to Auto Rifles and Machine Guns. Readied Auto Rifles and Machine Guns refill 10% of their Magazine every 1.3 seconds."
    },
    {
     "name": "An Insurmountable Skullfort",
@@ -1949,7 +1949,7 @@ export const COMPENDIUM = {
     "perk": "Reflective Vents",
     "slot": "Legs",
     "synergy": null,
-    "brief": "During a slide, after sprinting for at least 1.5 seconds, while Class Ability Energy is full: Projects a 180° frontal shield that reflects damage and projectiles for 0.45 seconds. Reflected Projectiles deal 50% increased damage."
+    "brief": "During a slide, after sprinting for at least 1.5 seconds, while Class Ability Energy is full: Projects a 180° frontal shield that reflects damage and projectiles for 0.6 seconds. Reflected Projectiles deal 50% increased damage."
    },
    {
     "name": "Arbor Warden",
@@ -1997,7 +1997,7 @@ export const COMPENDIUM = {
     "name": "Crest of Alpha Lupi",
     "perk": "Survival Well",
     "slot": "Chest",
-    "synergy": "Void",
+    "synergy": null,
     "brief": "On Class Ability Usage: Instantly restores Health and Shields to the wielder and allies in Line of Sight within 12 metres, centered on the wielder. Healing is based on the equipped Class Ability. Barricade restores 160 Health and 110…"
    },
    {
@@ -2012,7 +2012,7 @@ export const COMPENDIUM = {
     "perk": "Horns of Doom",
     "slot": "Gauntlets",
     "synergy": "Void",
-    "brief": "Scoring 2–3 Void Kills within 10 seconds of each grants a stack of Void Weapon Surge for 11 [6] seconds, up to a maximum of x4 Void Weapon Surge. Additional Void Kills while at x4 Weapon Surge refresh the buff duration."
+    "brief": "Void Kills progress a 3-Point Counter, with each kill adding +1, with a 50% chance of +2 instead. Grants a stack of Void Weapon Surge for 11 [6] seconds, up to a maximum of x4 Void Surge. Additional Void Kills while at x4 Weapon Surge…"
    },
    {
     "name": "Dunemarchers",
@@ -2026,14 +2026,14 @@ export const COMPENDIUM = {
     "perk": "Resolute",
     "slot": "Helmet",
     "synergy": "Arc",
-    "brief": "Scoring 2–3 Arc Kills within 10 seconds of each grants a stack of Arc Weapon Surge for 11 [6] seconds, up to a maximum of x4 Arc Weapon Surge. Additional Arc Kills while at x4 Weapon Surge refresh the buff duration."
+    "brief": "Arc Kills progress a 3-Point Counter, with each kill adding +1, with a 50% chance of +2 instead. Grants a stack of Arc Weapon Surge for 11 [6] seconds, up to a maximum of x4 Arc Surge. Additional Arc Kills while at x4 Weapon Surge refresh…"
    },
    {
     "name": "Hallowfire Heart",
     "perk": "Sunfire Furnace",
     "slot": "Chest",
     "synergy": "Solar",
-    "brief": "While a Solar Super Ability is equipped and charged: Ability Kills grant x2 Cure and grant stacks of Sunfire Furnace, up to 10 stacks for 20 seconds. Rank-and-File = 1 Stack | Elite = 2 | Unpowered Melee Kills also grant Cure and stacks.…"
+    "brief": "While a Solar Super Ability is equipped and charged: Passively grants +20 Airborne Effectiveness and 250% Additional Base Grenade/Class Regeneration Rate. Ability Kills grant x2 Cure and grant stacks of Sunfire Furnace, up to 10 stacks…"
    },
    {
     "name": "Hazardous Propulsion",
@@ -2061,7 +2061,7 @@ export const COMPENDIUM = {
     "perk": "Glacial Fortification",
     "slot": "Chest",
     "synergy": "Stasis",
-    "brief": "While a Stasis Super Ability is equipped: Class Abilities now spawn Stasis Crystals."
+    "brief": "While a Stasis Super Ability is equipped: Rally and Towering Barricades are replaced by Glacial Fortification."
    },
    {
     "name": "Icefall Mantle",
@@ -2096,7 +2096,7 @@ export const COMPENDIUM = {
     "perk": "Dreaded Visage",
     "slot": "Helmet",
     "synergy": "Void",
-    "brief": "Upon receiving damage from an enemy: Grants 5% Grenade, Melee, and Class Ability Energy. Incurs a 1 second cooldown between activations."
+    "brief": "Upon receiving damage from an enemy: Grants 5% Grenade, Melee, and Class Ability Energy. Incurs a 0.5 second cooldown between activations."
    },
    {
     "name": "Melas Panoplia",
@@ -2110,21 +2110,21 @@ export const COMPENDIUM = {
     "perk": "Seriously, Watch Out",
     "slot": "Legs",
     "synergy": "Arc",
-    "brief": "While Juggernaut's Shield is active: Grants a stack of Bolt Charge every 1.5 seconds."
+    "brief": "While Juggernaut's Shield is active: Grants a stack of Bolt Charge every 1.6 seconds. 0.9x Handling Animation Duration for 2.2 seconds upon deactivation."
    },
    {
     "name": "No Backup Plans",
     "perk": "Force Multiplier",
     "slot": "Gauntlets",
     "synergy": "Void",
-    "brief": "Passively grants +? Reload Speed and +30 Airborne Effectiveness to Shotguns."
+    "brief": "Passively grants +30 Reload Speed and +30 Airborne Effectiveness to Shotguns."
    },
    {
     "name": "One-Eyed Mask",
     "perk": "Vengeance",
     "slot": "Helmet",
     "synergy": null,
-    "brief": "Upon receiving damage: Highlights the first enemy that dealt damage for 8 seconds. Only one enemy can be highlight at once."
+    "brief": "Upon receiving damage: Highlights the first enemy that dealt damage for 8 seconds. Only one enemy can be highlight at once. Highlight is removed during Super Ability, if the enemy is either <100 meters away, or if they die."
    },
    {
     "name": "The Path of Burning Steps",
@@ -2138,7 +2138,7 @@ export const COMPENDIUM = {
     "perk": "Mecha Holster",
     "slot": "Legs",
     "synergy": null,
-    "brief": "Passively grants +40 Airborne Effectiveness to Submachine Guns. Stowed Submachine Guns are refilled after 1.25 seconds."
+    "brief": "Passively grants to Submachine Guns. Stowed Submachine Guns are refilled after 1 seconds."
    },
    {
     "name": "Peregrine Greaves",
@@ -2152,7 +2152,7 @@ export const COMPENDIUM = {
     "perk": "Beacons of Empowerment",
     "slot": "Legs",
     "synergy": "Solar",
-    "brief": "Sunspots can affect allies and be extended by dealing sustained Solar Weapon Damage. Seems to not work properly without the Aspect, and only getting a maximum of 2 second extension? Phoenix Cradle Sunspots have a white ring around them."
+    "brief": "Sunspots can affect allies, bestowing Sol Invictus to them. Phoenix Cradle Sunspots have a white ring around them. Cannot extend Sunspot duration despite description."
    },
    {
     "name": "Point-Contact Cannon Brace",
@@ -2187,7 +2187,7 @@ export const COMPENDIUM = {
     "perk": "Myrmidon's Reach",
     "slot": "Gauntlets",
     "synergy": "Void",
-    "brief": "Grants an additional Shield Throw Melee Ability Charge. Sentinel Shield's Shield Throw inflicts Weaken for 10 seconds. Enhanced Shield Throw: Becomes Shield-Piercing and inflicts weakens for 10 seconds on hit. Stunning a Barrier Champion…"
+    "brief": "Grants an additional Shield Throw Melee Ability Charge."
    },
    {
     "name": "Severance Enclosure",
@@ -2201,7 +2201,7 @@ export const COMPENDIUM = {
     "perk": "Clenched Fist",
     "slot": "Gauntlets",
     "synergy": null,
-    "brief": "Passively grants +100 Guard Resistance and +100 Guard Endurance."
+    "brief": "Enables infinite guarding and grants +100 Guard Resistance to Heavy Ammo Swords."
    },
    {
     "name": "Synthoceps",
@@ -2215,7 +2215,7 @@ export const COMPENDIUM = {
     "perk": "Ursine Guard",
     "slot": "Gauntlets",
     "synergy": "Void",
-    "brief": "While guarding with Unbreakable or Sentinel Shield: 15% Increased Movement Speed."
+    "brief": "While guarding with Unbreakable or Sentinel Shield: +1 m/s to Forward Standing Movement Speed. Translates to roughly 15% Increased Movement Speed. Lingers for 2 seconds upon no longer guarding."
    },
    {
     "name": "Wishful Ignorance",
@@ -2236,7 +2236,7 @@ export const COMPENDIUM = {
     "perk": "Armsbearer Chant",
     "slot": "Gauntlets",
     "synergy": null,
-    "brief": "Upon scoring 2 Precision Multikills: Creates an Orb of Power that grants 3.57% Super Energy for allies."
+    "brief": "Upon scoring 2 Precision Multikills: Creates an Orb of Power that grants 3.75% Super Energy for allies."
    }
   ],
   "Warlock": [
@@ -2245,7 +2245,7 @@ export const COMPENDIUM = {
     "perk": "Insatiable",
     "slot": "Helmet",
     "synergy": null,
-    "brief": "On Super Cast, for the Caster and Allies within ? meters. Fully restores Health, Grenade, Melee, and Class Ability Energy."
+    "brief": "On Super Cast: Restores 600 Health, and fully restores all Grenade, Melee, and Class Ability Energy. Allies within 15 meters share the same benefit."
    },
    {
     "name": "Astrocyte Verse",
@@ -2301,7 +2301,7 @@ export const COMPENDIUM = {
     "perk": "Chaotic Exchanger",
     "slot": "Gauntlets",
     "synergy": "Void",
-    "brief": "Overcharged Grenades inflict Weaken for 6? [2.5?] seconds."
+    "brief": "Overcharged Grenades inflict Weaken for 6 [3] seconds."
    },
    {
     "name": "Crown of Tempests",
@@ -2336,7 +2336,7 @@ export const COMPENDIUM = {
     "perk": "Cerebral Uplink",
     "slot": "Helmet",
     "synergy": null,
-    "brief": "Passively grants 45% Additional Base Grenade, Melee, and Class Regeneration Rate, and +15 Airborne Effectiveness."
+    "brief": "Passively grants 50% Additional Base Grenade, Melee, and Class Regeneration Rate, and +15 Airborne Effectiveness."
    },
    {
     "name": "Fallen Sunstar",
@@ -2538,7 +2538,7 @@ export const COMPENDIUM = {
     "name": "Vesper of Radius",
     "perk": "Planetary Torrent",
     "slot": "Chest",
-    "synergy": null,
+    "synergy": "Arc",
     "brief": "While within 15 meters of at least 3 enemies: Grants Additional Base Class Ability Regeneration Rate, scaling with enemy amount. 3 Enemies = 250% | 4 = 666% | 5 = 1085% | 6 = 1500%"
    },
    {
@@ -2546,7 +2546,7 @@ export const COMPENDIUM = {
     "perk": "Tome of Dawn",
     "slot": "Chest",
     "synergy": "Solar",
-    "brief": "While a Solar Super Ability is equipped: ADS while Airborne grants Tome of Dawn. Passively grants +50 Airborne Effectiveness while airborne."
+    "brief": "While a Solar Super Ability is equipped: ADS while Airborne triggers Tome of Dawn. Passively grants +50 Airborne Effectiveness."
    },
    {
     "name": "Winter's Guile",
@@ -2560,7 +2560,7 @@ export const COMPENDIUM = {
     "perk": "Lightgiver Chant",
     "slot": "Gauntlets",
     "synergy": null,
-    "brief": "On Ally Death: Grants 25% Class Ability Energy and 40% Damage Resist against Combatants for 15 seconds."
+    "brief": "On Ally Death: Grants 25% Class Ability Energy and 40% Combatant Damage Resist (Resist x3) for 15 seconds."
    }
   ]
  }
